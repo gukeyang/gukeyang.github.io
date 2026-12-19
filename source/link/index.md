@@ -5,6 +5,7 @@ type: link
 keywords: 友人帐,友链
 description: 欢迎交换友链
 top_img: false
+aside: false
 comments: true
 ---
 

@@ -49,3 +49,14 @@ html body[data-type="music"]{background:rgb(13,13,13)!important}
 body[data-type="music"] #web_bg{display:none!important}
 html:has(body[data-type="music"]){background:rgb(13,13,13)!important}
 body[data-type="music"] #an_music_bg{background-color:rgb(13,13,13)!important}
+
+/* 友链/朋友圈与 xiowo 一致：无侧栏、无页标题、全宽 */
+#content-inner:has(#flink-banners),#content-inner:has(.fcircle_page){max-width:1400px!important}
+#page:has(#flink-banners),#page:has(.fcircle_page){width:100%!important}
+#page:has(#flink-banners) .page-title,#page:has(.fcircle_page) .page-title{display:none!important}
+#flink-banners #skills-tags-group-all .tags-group-icon{width:120px!important;height:120px!important;border-radius:50%!important;padding:0!important;overflow:hidden;background:none!important;box-shadow:0 8px 24px rgba(0,0,0,.18)!important}
+#flink-banners #skills-tags-group-all .tags-group-icon img{width:100%!important;height:100%!important;object-fit:cover;border-radius:50%;filter:none!important}
+#flink-banners .banners-title-big{font-size:56px;font-weight:800}
+.fcircle_page .author-content-item.fcirclePage{height:420px;border-radius:24px}
+.fcircle_page .author-content-item-title{font-size:56px!important;font-weight:800}
+@media(max-width:768px){#flink-banners .banners-title-big{font-size:34px}.fcircle_page .author-content-item-title{font-size:36px!important}.fcircle_page .author-content-item.fcirclePage{height:300px}#flink-banners #skills-tags-group-all .tags-group-icon{width:84px!important;height:84px!important}}
