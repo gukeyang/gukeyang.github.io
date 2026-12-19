@@ -5,8 +5,8 @@
 # Site
 title: Su的小站
 subtitle: '经常笑一笑，生活没烦恼'
-description: 'Su的个人博客，Java后端 / 打工人'
-keywords:
+description: 'Su的小站：Java后端、AI短剧与副业探索。经常笑一笑，生活没烦恼。'
+keywords: Su,Java,Spring Boot,AI短剧,副业,Hexo,郑州
 author: Su
 language: zh-CN
 timezone: 'Asia/Shanghai'
@@ -71,7 +71,7 @@ tag_map:
 
 # Metadata elements
 ## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
-meta_generator: true
+meta_generator: false
 
 # Date / Time format
 ## Hexo uses Moment.js to parse and display date
@@ -108,3 +108,24 @@ search:
   field: post
   content: true
   format: html
+
+# RSS订阅
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  hub:
+  content: true
+  content_limit: 140
+  content_limit_delim: ' '
+  order_by: -date
+  icon: /img/icon/192.png
+  autodiscovery: true
+  template:
+
+# Sitemap
+sitemap:
+  path: sitemap.xml
+  rel: false
+  tags: true
+  categories: true
