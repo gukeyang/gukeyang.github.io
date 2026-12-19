@@ -5,7 +5,7 @@ menu:
     分类: /categories/ || anzhiyu-icon-shapes
     标签: /tags/ || anzhiyu-icon-tags
   我的:
-    即刻说说: /essay/ || anzhiyu-icon-lightbulb
+    说说: /essay/ || anzhiyu-icon-lightbulb
     音乐馆: /music/ || anzhiyu-icon-music
     追番: /bangumis/ || anzhiyu-icon-bilibili
   友链:
@@ -480,7 +480,7 @@ footer:
             link: https://github.com/anzhiyu-c/hexo-theme-anzhiyu
       - title: 导航
         links:
-          - title: 即刻说说
+          - title: 说说
             link: /essay/
           - title: 友人帐
             link: /link/

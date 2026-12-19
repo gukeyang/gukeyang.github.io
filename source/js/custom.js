@@ -61,3 +61,14 @@ if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='mu
     },800);
   });
 })();
+// 即刻说说改名为说说（主题写死的卡片小字）
+(function(){
+  function rename(){
+    document.querySelectorAll('.author-content-item-tips').forEach(function(el){
+      if(el.textContent.trim()==='即刻说说')el.textContent='说说';
+    });
+  }
+  rename();
+  document.addEventListener('pjax:complete',rename);
+  document.addEventListener('DOMContentLoaded',rename);
+})();
