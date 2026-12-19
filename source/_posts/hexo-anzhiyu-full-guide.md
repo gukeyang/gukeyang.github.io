@@ -1,13 +1,13 @@
 ---
 title: Hexo + 安知鱼主题全流程：从安装到上线
 date: 2026-12-19 14:37:00
-updated: 2026-12-19 14:37:00
+updated: 2026-12-19 18:40:00
 categories: Hexo
 tags: [Hexo, 安知鱼, 博客]
 cover: /img/cover/hexo-anzhiyu-v3.jpg
 top_img: /img/cover/hexo-anzhiyu-v3.jpg
-description: 我把博客推倒重来了一遍：Hexo 框架 + 安知鱼主题，本地安装、一步步配置、GitHub Pages 部署、giscus 评论，还有一路上踩的坑，全记在这篇里。
-keywords: Hexo,安知鱼,博客,GitHub Pages,giscus
+description: 我把博客推倒重来了一遍：Hexo 框架 + 安知鱼主题，本地安装、一步步配置、GitHub Pages 部署、Twikoo 评论，还有一路上踩的坑，全记在这篇里。
+keywords: Hexo,安知鱼,博客,GitHub Pages,Twikoo
 comments: true
 toc: true
 toc_number: false
@@ -19,7 +19,7 @@ sticky: 100
 swiper_index: 1
 top_group_index: 1
 main_color: '#425AEF'
-ai: Su 的博客搭建全记录：先装 Hexo 再装安知鱼主题，配置一步步过，GitHub Pages 自动部署，giscus 做评论，默认配置和顶部图白底等坑都写清楚了。
+ai: Su 的博客搭建全记录：先装 Hexo 再装安知鱼主题，配置一步步过，GitHub Pages 自动部署，Twikoo 做评论，默认配置和顶部图白底等坑都写清楚了。
 ---
 
 这是我博客的第一篇文章。之前博客里塞了一堆示例文章，分类标签都不是我想要的，我干脆全删了，自己从这篇开始发。
@@ -111,15 +111,17 @@ git add . && git commit -m "新文章" && git push
 
 文章头部的 front-matter 我固定写这些：标题、日期、分类、标签、封面、描述、开目录、开评论。封面图放 `source/img/` 下面，引用本地路径，不依赖外链图床，免得哪天图床挂了全站开天窗。
 
-## 第四步：评论用 giscus
+## 第四步：评论用 Twikoo
 
-评论我选的 giscus，它把 GitHub Discussions 当评论区，免费、不用自己搭后端。开通要三步，少一步都不行：
+评论我一开始用的是 giscus（把 GitHub Discussions 当评论区），后来换成了 **Twikoo**：访客不用登录、填个昵称就能评论，还带表情面板，门槛低很多。代价是要自己搭一个免费后端，流转是这样的：
 
-1. 仓库 Settings → Features 里把 **Discussions** 打开。
-2. 安装 **giscus GitHub App**，只授权这一个仓库。不装的话 giscus 官网配置页会直接拒绝你的仓库，我就是卡在这一步才知道的。
-3. 去 giscus.app 填仓库和分类，生成 `repo_id` 和 `category_id`，填回 `_config.anzhiyu.yml` 的 giscus 配置里，`comments.use` 设为 `Giscus`。
+- **博客本体**：Hexo 生成的静态页，放在 GitHub Pages。
+- **评论后端**：Twikoo 部署在 Netlify（免费版），负责收发评论。
+- **评论数据**：存在 MongoDB Atlas 免费集群里，512MB，纯文字评论够用很久。
 
-访客用 GitHub 账号登录就能评论，评论数据就在我自己仓库的 Discussions 里，不怕第三方跑路。
+开通顺序：先注册 MongoDB Atlas 建免费集群拿到连接串，再用 GitHub 登录 Netlify 部署 Twikoo，把连接串填进环境变量，最后把 Netlify 给的地址填进 `_config.anzhiyu.yml` 的 `twikoo.envId`，`comments.use` 设为 `Twikoo`。第一次打开评论区时，在 Twikoo 内嵌管理面板里设好管理员密码，就能管评论了。
+
+一个小提醒：输入框里选表情显示的是表情代码，发送出去就变成表情了，不是坏了。
 
 ## 踩过的坑
 
