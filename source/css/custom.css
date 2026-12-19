@@ -249,3 +249,9 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
 #afterimg{position:absolute!important;left:50%!important;bottom:0!important;transform:translateX(-50%);width:100%!important;height:auto!important;z-index:2!important;pointer-events:none!important}
 }
 @media(max-width:600px){#maincontent{width:100%!important}#envelope{width:100%!important;padding-top:0!important}.formmain{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.12)}}
+
+/* 赞赏名单占位卡片：虚线边框，和真实名单区分 */
+.reward-list-item.su-reward-placeholder {
+  border-style: dashed;
+  opacity: .75;
+}

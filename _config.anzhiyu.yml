@@ -1218,10 +1218,10 @@ dynamicEffect:
 inject:
   head:
     # 自定义css
-    - <link rel="stylesheet" href="/css/custom.css?v=20261219u">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261219v">
 
   bottom:
-    - <script src="/js/custom.js?v=20261219u"></script>
+    - <script src="/js/custom.js?v=20261219v"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 

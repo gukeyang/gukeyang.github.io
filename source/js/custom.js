@@ -250,3 +250,27 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
   document.addEventListener('pjax:complete',function(){setTimeout(fix,300);});
   if(document.readyState!=='loading')setTimeout(fix,800);
 })();
+
+// 赞赏名单占位版：只有「虚位以待」时隐藏金额/日期/更新时间，人数显示 0，不装作已有赞赏者
+(function(){
+  function fixRewardPlaceholder(){
+    var card=document.getElementById('about-reward');
+    if(!card)return;
+    var names=card.querySelectorAll('.reward-list-item-name');
+    if(names.length!==1||names[0].textContent.trim()!=='虚位以待')return;
+    names[0].textContent='虚位以待 · 等你来充电';
+    var item=names[0].closest('.reward-list-item');
+    if(item){
+      item.classList.add('su-reward-placeholder');
+      var group=item.querySelector('.reward-list-bottom-group');
+      if(group)group.style.display='none';
+    }
+    var update=card.querySelector('.reward-list-updateDate');
+    if(update)update.style.display='none';
+    var people=card.querySelector('#people b');
+    if(people)people.textContent='0';
+  }
+  document.addEventListener('DOMContentLoaded',fixRewardPlaceholder);
+  document.addEventListener('pjax:complete',fixRewardPlaceholder);
+  if(document.readyState!=='loading')fixRewardPlaceholder();
+})();
