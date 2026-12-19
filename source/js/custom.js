@@ -167,6 +167,13 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
       if(ok){var c=document.getElementById('post-comment');if(c)setTimeout(function(){c.scrollIntoView({behavior:'smooth'})},600)}
     })});
   }
-  function init(){wall();checks();fish();if(document.getElementById('random-post')&&!document.getElementById('random-post').textContent.trim())fetchRandomPost()}
+  function commentHint(){
+    var head=document.querySelector('#post-comment .comment-head');
+    if(!head||document.querySelector('.su-comment-hint'))return;
+    var d=document.createElement('div');d.className='su-comment-hint';
+    d.innerHTML='用 GitHub 账号登录即可评论；点评论区右上角的 😊 表情可添加反应；输入框支持 Markdown，表情可直接打代码，如 <code>:smile:</code> <code>:heart:</code> <code>:tada:</code>，预览里会变成表情。';
+    head.after(d);
+  }
+  function init(){commentHint();wall();checks();fish();if(document.getElementById('random-post')&&!document.getElementById('random-post').textContent.trim())fetchRandomPost()}
   init();document.addEventListener('pjax:complete',init);document.addEventListener('DOMContentLoaded',init);
 })();

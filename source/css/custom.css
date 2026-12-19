@@ -139,3 +139,11 @@ html[data-theme="dark"] body[data-type="fcircle"] #web_bg{background:#000!import
 .su-fish-row>.su-fish-card{flex:1 1 0;min-width:0;width:auto!important;animation:none!important;opacity:1!important;visibility:visible!important;transform:none}
 .su-fish-row>.su-fish-card:hover{transform:translateY(-4px)}
 @media(max-width:768px){.su-fish-row{flex-direction:column}.su-fish-row>.su-fish-card{flex:none;width:100%!important}}
+
+/* 评论 giscus 修复：全宽页（友链/朋友圈）不再拉伸，限宽居中；iframe 占满容器 */
+#post-comment{max-width:920px!important;width:100%!important;margin:1.5rem auto 0!important;box-sizing:border-box}
+#post-comment .comment-wrap,#giscus-wrap,.giscus{width:100%!important;max-width:100%!important}
+iframe.giscus-frame{width:100%!important;max-width:100%!important;border:0!important;min-height:340px;color-scheme:light}
+[data-theme="dark"] iframe.giscus-frame{color-scheme:dark}
+.su-comment-hint{margin:.2rem 0 1rem;font-size:.85rem;line-height:1.7;color:var(--anzhiyu-secondtext,#858585)}
+.su-comment-hint code{padding:.05rem .35rem;border-radius:6px;background:rgba(127,140,170,.16);font-size:.85em}

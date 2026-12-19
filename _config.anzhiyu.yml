@@ -377,7 +377,7 @@ giscus:
     data-lang: zh-CN
     data-mapping: pathname
     data-category: Announcements
-    data-input-position: bottom
+    data-input-position: top
 
 # Chat Services
 # --------------------------------------
@@ -1226,10 +1226,10 @@ inject:
   head:
     # 自定义css
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
-    - <link rel="stylesheet" href="/css/custom.css?v=20261219f">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261219g">
 
   bottom:
-    - <script src="/js/custom.js?v=20261219f"></script>
+    - <script src="/js/custom.js?v=20261219g"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 
