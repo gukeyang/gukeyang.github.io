@@ -100,15 +100,15 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
     load().then(function(list){
       root.dataset.suDone='1';
       var authors={};list.forEach(function(p){authors[p.author]=1});
-      var shown=10;
+      var shown=12;
       var fallbacks=['/img/wallpaper-cloud-sunset.jpg','/img/banner.jpg','/img/fanren-bg.jpg','/img/album/gate.jpg','/img/album/chongqing.jpg'];
       function card(p,i){
         var h=hue(p.author||'鱼'),initial=esc((p.author||'鱼').charAt(0));
         var fb=fallbacks[(h+i)%fallbacks.length];
-        var cover='<img class="su-fish-cover" src="'+esc(p.cover||fb)+'" data-fallback="'+fb+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.fallback&&this.src.indexOf(this.dataset.fallback)<0)this.src=this.dataset.fallback;else this.remove()">';
-        return '<a class="su-fish-card" style="animation-delay:'+((i%10)*45)+'ms" href="'+esc(p.link)+'" target="_blank" rel="noopener">'
+        var cover='<img class="su-fish-cover" src="'+esc(p.avatar||p.cover||fb)+'" data-fallback="'+esc(p.cover||fb)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.fallback&&this.src.indexOf(this.dataset.fallback)<0)this.src=this.dataset.fallback;else this.remove()">';
+        return '<a class="su-fish-card" style="animation-delay:'+((i%12)*45)+'ms" href="'+esc(p.link)+'" target="_blank" rel="noopener">'
           +'<div class="su-fish-body"><div class="su-fish-title">'+esc(p.title)+'</div>'
-          +'<div class="su-fish-meta"><span class="su-fish-avatar" style="background:linear-gradient(135deg,hsl('+h+',65%,55%),hsl('+((h+50)%360)+',65%,45%))">'+initial+'<img src="'+esc(p.avatar)+'" alt="" referrerpolicy="no-referrer" onerror="this.remove()"></span><span>'+esc(p.author)+'</span><span>·</span><span>'+esc(p.date)+'</span></div></div>'
+          +'<div class="su-fish-meta"><span class="su-fish-pill"><span class="su-fish-avatar" style="background:linear-gradient(135deg,hsl('+h+',65%,55%),hsl('+((h+50)%360)+',65%,45%))">'+initial+'<img src="'+esc(p.avatar)+'" alt="" referrerpolicy="no-referrer" onerror="this.remove()"></span><span>'+esc(p.author)+'</span></span><span class="su-fish-pill su-fish-date">📅 '+esc(p.date)+'</span></div></div>'
           +'<div class="su-fish-coverwrap">'+cover+'</div></a>';
       }
       function render(){
@@ -118,7 +118,7 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
         if(shown<list.length)h+='<button class="su-fish-more" type="button">加载更多</button>';
         root.innerHTML=h;
         var more=root.querySelector('.su-fish-more');
-        if(more)more.onclick=function(){shown+=10;render()};
+        if(more)more.onclick=function(){shown+=12;render()};
       }
       render();
     }).catch(function(){});

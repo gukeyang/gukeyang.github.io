@@ -1226,10 +1226,10 @@ inject:
   head:
     # 自定义css
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
-    - <link rel="stylesheet" href="/css/custom.css?v=20261219b">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261219c">
 
   bottom:
-    - <script src="/js/custom.js?v=20261219b"></script>
+    - <script src="/js/custom.js?v=20261219c"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 
