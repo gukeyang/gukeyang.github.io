@@ -1219,7 +1219,7 @@ inject:
   head:
     # 自定义css
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
-    - <link rel="stylesheet" href="/css/custom.css?v=20261219k">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261219l">
 
   bottom:
     - <script src="/js/custom.js?v=20261219k"></script>
