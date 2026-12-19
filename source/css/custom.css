@@ -178,3 +178,38 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
 @media(max-width:768px){#swiper_container{height:auto;min-height:200px}.blog-slider__img{width:100%}.blog-slider__content{padding:0 18px 22px}#topPostGroup{flex-wrap:wrap!important;height:auto!important}#topPostGroup .top-group-list-item{flex:1 1 45%;height:130px!important}}
 .blog-slider__img img{object-fit:contain!important;background:#f2f6ff}
 #topPostGroup .post_cover img{object-position:top}
+
+/* 首页美化 2026-12-19k：随便逛逛遮挡 + 轮播/推荐封面裁切 */
+/* 1) 技能墙：悬停时标题退场，不再与「随便逛逛」叠字 */
+#random-banner .banners-title{transition:opacity .35s ease,transform .35s ease}
+#random-banner #skills-tags-group-all{transition:filter .35s ease,opacity .35s ease}
+#random-banner:hover .banners-title,#random-banner:focus-within .banners-title{opacity:0;transform:translateY(-12px)}
+#random-banner:hover #skills-tags-group-all{filter:blur(3px);opacity:.55}
+#random-banner #random-hover{z-index:4;justify-content:center;padding:0 2.6rem!important;font-size:42px;font-weight:800;letter-spacing:.04em;line-height:1.15;background:linear-gradient(120deg,rgba(35,58,205,.90),rgba(66,89,239,.72) 55%,rgba(56,150,255,.58))!important;backdrop-filter:blur(10px) saturate(1.25);-webkit-backdrop-filter:blur(10px) saturate(1.25)}
+#random-banner:hover #random-hover{padding-left:2.6rem!important}
+#random-banner #random-hover>i{font-size:34px;line-height:1;margin-bottom:14px;opacity:.95}
+#random-banner #random-hover .bannerText{display:flex;align-items:center;gap:14px}
+#random-banner #random-hover .bannerText i{font-size:38px;line-height:1;margin:0;transition:transform .35s ease}
+#random-banner:hover #random-hover .bannerText i{transform:translateX(8px)}
+#random-banner #random-hover::after{content:"随机打开一篇文章";margin-top:14px;font-size:15px;font-weight:500;letter-spacing:.14em;opacity:.88}
+/* 2) 轮播封面：容器与封面同比例(1200x630)，整图显示不裁字 */
+.blog-slider__item{min-width:0}
+.blog-slider__img{flex:0 0 46%;width:auto!important;height:auto!important;aspect-ratio:1200/630;padding:0!important;margin:12px 0 12px 12px;border-radius:10px;box-shadow:0 8px 24px rgba(30,45,90,.16)}
+.blog-slider__img img{width:100%!important;height:100%!important;object-fit:cover!important;border-radius:10px}
+.blog-slider__content{flex:1;min-width:0;padding:0 34px 0 20px!important}
+.blog-slider__title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:19px;line-height:1.45;margin:8px 0 10px}
+.blog-slider__text{height:auto;min-height:3em}
+/* 3) 轮播下推荐卡：横排，左封面完整显示、右标题居中，不再压扁裁字 */
+#topPostGroup .top-group-list-item{flex-direction:row!important;align-items:stretch!important;overflow:hidden;border-radius:12px}
+#topPostGroup .post_cover{flex:0 0 50%;width:auto!important;min-width:0}
+#topPostGroup .post_cover a{height:100%!important;overflow:hidden;background:linear-gradient(135deg,#eef4ff,#e2ecff)}
+#topPostGroup .post_cover img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;transition:transform .45s ease}
+#topPostGroup .top-group-list-item:hover .post_cover img{transform:scale(1.035)}
+#topPostGroup .top-group-info{flex:1;min-width:0;display:flex;align-items:center;padding:.7rem .85rem!important}
+#topPostGroup .top-group-info .article-title{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.92rem!important;line-height:1.55!important;font-weight:700}
+@media(max-width:768px){
+  .blog-slider__img{flex:none;width:calc(100% - 24px)!important;margin:12px}
+  .blog-slider__content{padding:0 18px 20px!important;text-align:left}
+  #topPostGroup .post_cover{flex-basis:52%}
+  #random-banner #random-hover{font-size:34px;padding:0 1.6rem!important}
+}
