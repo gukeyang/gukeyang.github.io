@@ -5,7 +5,7 @@
   "date": "2026-06-07",
   "author": "安知鱼",
   "site": "https://blog.anheyu.com/",
-  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "avatar": "https://github.com/anzhiyu-c.png",
   "cover": ""
  },
  {
@@ -14,7 +14,7 @@
   "date": "2026-06-07",
   "author": "安知鱼",
   "site": "https://blog.anheyu.com/",
-  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "avatar": "https://github.com/anzhiyu-c.png",
   "cover": ""
  },
  {
@@ -32,7 +32,7 @@
   "date": "2026-01-21",
   "author": "安知鱼",
   "site": "https://blog.anheyu.com/",
-  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "avatar": "https://github.com/anzhiyu-c.png",
   "cover": ""
  },
  {
@@ -41,7 +41,7 @@
   "date": "2026-01-19",
   "author": "安知鱼",
   "site": "https://blog.anheyu.com/",
-  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "avatar": "https://github.com/anzhiyu-c.png",
   "cover": ""
  },
  {
@@ -50,7 +50,7 @@
   "date": "2026-01-17",
   "author": "安知鱼",
   "site": "https://blog.anheyu.com/",
-  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "avatar": "https://github.com/anzhiyu-c.png",
   "cover": ""
  },
  {
@@ -68,7 +68,7 @@
   "date": "2025-12-23",
   "author": "安知鱼",
   "site": "https://blog.anheyu.com/",
-  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "avatar": "https://github.com/anzhiyu-c.png",
   "cover": ""
  },
  {
@@ -86,8 +86,8 @@
   "date": "2025-12-11",
   "author": "安知鱼",
   "site": "https://blog.anheyu.com/",
-  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
-  "cover": ""
+  "avatar": "https://github.com/anzhiyu-c.png",
+  "cover": "https://blog.anheyu.com/api/pro/images/q1c3F/ArticleImage"
  },
  {
   "title": "React 安全漏洞：一场连环翻车事故",
@@ -95,7 +95,7 @@
   "date": "2025-12-11",
   "author": "安知鱼",
   "site": "https://blog.anheyu.com/",
-  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "avatar": "https://github.com/anzhiyu-c.png",
   "cover": ""
  },
  {
@@ -105,7 +105,7 @@
   "author": "Hexo",
   "site": "https://hexo.io/",
   "avatar": "https://hexo.io/icon/favicon-196x196.png",
-  "cover": ""
+  "cover": "https://hexo.io/icon/og-image-wide.png"
  },
  {
   "title": "hexo 8.0.0 Released",
@@ -114,7 +114,7 @@
   "author": "Hexo",
   "site": "https://hexo.io/",
   "avatar": "https://hexo.io/icon/favicon-196x196.png",
-  "cover": ""
+  "cover": "https://hexo.io/icon/og-image-wide.png"
  },
  {
   "title": "没停更！最近在玩这些 DIY",
@@ -123,7 +123,7 @@
   "author": "Keaeye",
   "site": "https://blog.keaeye.fun/",
   "avatar": "https://blog.keaeye.fun/favicon.ico",
-  "cover": ""
+  "cover": "http://blog.keaeye.fun/img/cover/diy.jpg"
  },
  {
   "title": "cloudflare封号事件",
@@ -213,6 +213,6 @@
   "author": "Hexo",
   "site": "https://hexo.io/",
   "avatar": "https://hexo.io/icon/favicon-196x196.png",
-  "cover": ""
+  "cover": "https://hexo.io/icon/og-image-wide.png"
  }
 ]

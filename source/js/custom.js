@@ -91,7 +91,7 @@ if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='mu
       },240);
     }).catch(function(){box.classList.remove('su-fading')});
   };
-  var FALLBACK=['/img/wallpaper-cloud-sunset.jpg','/img/cover/site-styles-v3.jpg','/img/cover/hexo-anzhiyu-v3.jpg','/img/banner.jpg','/img/fanren-bg.jpg','/img/cover/gate.jpg','/img/cover/stardew.jpg','/img/zhengzhou-map.jpg'];
+  function hue(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%360;return h}
   function fish(){
     var root=document.getElementById('hexo-circle-of-friends-root');if(!root||root.dataset.suDone)return;
     var tips=document.querySelector('.fcirclePage .author-content-item-tips');
@@ -101,11 +101,12 @@ if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='mu
       var authors={};list.forEach(function(p){authors[p.author]=1});
       var shown=10;
       function card(p,i){
-        var cover=p.cover||FALLBACK[i%FALLBACK.length];
+        var h=hue(p.author||'鱼'),initial=esc((p.author||'鱼').charAt(0));
+        var cover=p.cover?'<img class="su-fish-cover" src="'+esc(p.cover)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'';
         return '<a class="su-fish-card" href="'+esc(p.link)+'" target="_blank" rel="noopener">'
-          +'<img class="su-fish-cover" src="'+esc(cover)+'" alt="" loading="lazy" onerror="this.onerror=null;this.src=\''+FALLBACK[i%FALLBACK.length]+'\'">'
-          +'<div class="su-fish-title">'+esc(p.title)+'</div>'
-          +'<div class="su-fish-meta"><img src="'+esc(p.avatar)+'" alt="" onerror="this.style.display=\'none\'"><span>'+esc(p.author)+'</span><span>·</span><span>'+esc(p.date)+'</span></div></a>';
+          +'<div class="su-fish-body"><div class="su-fish-title">'+esc(p.title)+'</div>'
+          +'<div class="su-fish-meta"><span class="su-fish-avatar" style="background:linear-gradient(135deg,hsl('+h+',65%,55%),hsl('+((h+50)%360)+',65%,45%))">'+initial+'<img src="'+esc(p.avatar)+'" alt="" referrerpolicy="no-referrer" onerror="this.remove()"></span><span>'+esc(p.author)+'</span><span>·</span><span>'+esc(p.date)+'</span></div></div>'
+          +'<div class="su-fish-coverwrap" style="background:linear-gradient(135deg,hsl('+h+',70%,72%),hsl('+((h+60)%360)+',70%,52%))"><span class="su-fish-initial">'+initial+'</span>'+cover+'</div></a>';
       }
       function render(){
         var h='<div class="su-fish-head"><h2>🐟 鱼塘</h2><span class="su-fish-stats">共 '+list.length+' 篇文章 · '+Object.keys(authors).length+' 位友链博主</span></div><div class="su-fish-grid">';
