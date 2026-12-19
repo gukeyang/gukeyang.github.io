@@ -203,6 +203,10 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
    中间两张都透明露出白底。内层保持常显，只让Swiper整卡交叉淡入淡出。 */
 #swiper_container.su-swiper-ready .blog-slider__item .blog-slider__img img,
 #swiper_container.su-swiper-ready .blog-slider__item .blog-slider__content>*{opacity:1!important;transform:none!important;transition:none!important}
+/* 轮播文字重叠修复：整卡交叉淡入时两张卡的文字会同时半透明叠字。
+   图片继续交叉淡入，文字错开时序：旧文字先快速淡出，新文字等旧的消失后再淡入。 */
+#swiper_container.su-swiper-ready .blog-slider__item .blog-slider__content{opacity:0;transition:opacity .16s ease}
+#swiper_container.su-swiper-ready .blog-slider__item.swiper-slide-active .blog-slider__content{opacity:1;transition:opacity .28s ease .24s}
 /* 3) 轮播下推荐卡：横排，左封面完整显示、右标题居中，不再压扁裁字 */
 #topPostGroup .top-group-list-item{flex-direction:row!important;align-items:stretch!important;overflow:hidden;border-radius:12px}
 #topPostGroup .post_cover{flex:0 0 50%;width:auto!important;min-width:0}
