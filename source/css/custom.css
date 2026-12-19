@@ -147,3 +147,34 @@ iframe.giscus-frame{width:100%!important;max-width:100%!important;border:0!impor
 [data-theme="dark"] iframe.giscus-frame{color-scheme:dark}
 .su-comment-hint{margin:.2rem 0 1rem;font-size:.85rem;line-height:1.7;color:var(--anzhiyu-secondtext,#858585)}
 .su-comment-hint code{padding:.05rem .35rem;border-radius:6px;background:rgba(127,140,170,.16);font-size:.85em}
+
+/* 首页顶部修复：轮播空白兜底 + 技能墙/分类卡/推荐卡对齐 */
+#home_top{animation:none!important;opacity:1!important}
+.swiper_container_card{align-items:stretch!important;justify-content:space-between!important;gap:10px}
+div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-right:0!important}
+#swiper_container_blog{width:calc(49% - 5px)!important;display:flex;flex-direction:column;height:340px}
+#swiper_container{height:200px;flex:none}
+#topPostGroup{height:130px!important;margin-top:10px;flex-wrap:nowrap!important;gap:10px}
+#topPostGroup .top-group-list-item{flex:1 1 0;width:auto!important;height:130px!important;max-height:130px!important;min-width:0}
+#topPostGroup .top-group-list-none{display:none!important}
+#topPostGroup .post_cover a{height:84px!important}
+#topPostGroup .post_cover img{height:84px!important;width:100%!important;object-fit:cover}
+#random-banner{flex:1;min-height:0}
+#random-banner .banners-title{z-index:3;pointer-events:none}
+#random-banner .banners-title-big{color:var(--anzhiyu-fontcolor);text-shadow:0 2px 14px var(--anzhiyu-card-bg),0 0 3px var(--anzhiyu-card-bg)}
+#random-banner #skills-tags-group-all .tags-group-icon{width:112px;height:112px}
+#random-banner #skills-tags-group-all .tags-group-icon img{width:62px;height:62px}
+.categoryGroup{height:82px!important;gap:10px;animation:none!important;opacity:1!important}
+.categoryGroup .categoryItem{flex:1 1 0;width:auto!important;margin-right:0!important;min-width:0;transition:flex .5s cubic-bezier(.65,.15,.37,1.19)}
+.categoryGroup .categoryItem:hover{width:auto!important;flex:1.18 1 0}
+.blog-slider__img{width:300px}
+.blog-slider__content{padding-left:8px;padding-right:36px}
+/* Swiper 未就绪时先显示第一张，不留空白 */
+#swiper_container:not(.su-swiper-ready) .blog-slider__item{display:none;width:100%!important}
+#swiper_container:not(.su-swiper-ready) .blog-slider__item:first-child{display:flex}
+#swiper_container:not(.su-swiper-ready) .blog-slider__item:first-child .blog-slider__img img{opacity:1!important}
+#swiper_container:not(.su-swiper-ready) .blog-slider__item:first-child .blog-slider__content>*{opacity:1!important;transform:none!important}
+@media(max-width:1200px){#swiper_container_blog{width:100%!important;height:auto}#topPostGroup{height:130px!important}}
+@media(max-width:768px){#swiper_container{height:auto;min-height:200px}.blog-slider__img{width:100%}.blog-slider__content{padding:0 18px 22px}#topPostGroup{flex-wrap:wrap!important;height:auto!important}#topPostGroup .top-group-list-item{flex:1 1 45%;height:130px!important}}
+.blog-slider__img img{object-fit:contain!important;background:#f2f6ff}
+#topPostGroup .post_cover img{object-position:top}

@@ -186,3 +186,47 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
   function init(){commentHint();wall();checks();fish();if(document.getElementById('random-post')&&!document.getElementById('random-post').textContent.trim())fetchRandomPost()}
   init();document.addEventListener('pjax:complete',init);document.addEventListener('DOMContentLoaded',init);
 })();
+
+// 首页轮播修复：主题 top.pug 在有说说数据时不加载 Swiper 脚本，
+// 而说说条 home_essay 关闭时 bbTimeList 也不加载，导致 Swiper 未定义、
+// 轮播区整块空白。这里自托管加载并初始化，覆盖主题的 initBlogSlider。
+(function(){
+  var loading=null;
+  function loadSwiper(){
+    if(window.Swiper)return Promise.resolve();
+    if(loading)return loading;
+    loading=new Promise(function(resolve,reject){
+      var s=document.createElement('script');
+      s.src='/js/vendor/swiper.min.js';
+      s.onload=resolve;s.onerror=reject;
+      document.head.appendChild(s);
+    });
+    return loading;
+  }
+  function init(){
+    var box=document.getElementById('swiper_container');
+    if(!box||box.dataset.suSwiper)return;
+    // 首页顶部封面不走懒加载占位，立即换真图，避免轮播/推荐卡空白
+    document.querySelectorAll('#home_top img[data-lazy-src]').forEach(function(img){
+      img.src=img.dataset.lazySrc;img.removeAttribute('data-lazy-src');
+    });
+    if(box.swiper){box.dataset.suSwiper='1';box.classList.add('su-swiper-ready');return;}
+    loadSwiper().then(function(){
+      if(!document.body.contains(box)||box.dataset.suSwiper)return;
+      box.dataset.suSwiper='1';
+      var swiper=new Swiper(box,{
+        passiveListeners:true,spaceBetween:30,effect:'fade',loop:true,
+        autoplay:{disableOnInteraction:true,delay:3000},
+        mousewheel:{passive:true},
+        pagination:{el:'.blog-slider__pagination',clickable:true}
+      });
+      box.classList.add('su-swiper-ready');
+      box.addEventListener('mouseenter',function(){swiper.autoplay.stop()});
+      box.addEventListener('mouseleave',function(){swiper.autoplay.start()});
+    }).catch(function(){});
+  }
+  window.initBlogSlider=init;
+  init();
+  document.addEventListener('DOMContentLoaded',init);
+  document.addEventListener('pjax:complete',init);
+})();
