@@ -3,28 +3,6 @@
   tips: 经常笑一笑，生活没烦恼
   buttonLink: /about/
   buttonText: 关于我
-  top_background: /img/banner.jpg
   limit: 20
-  home_essay: true
-  essay_list:
-    - content: 博客补齐了相册、说说、项目页和五篇新文章，这下不空了。
-      date: 2026-12-19 11:10:00
-      from: Su的小站
-    - content: 博客改名 Su的小站，头像换成御坂美琴。
-      date: 2026-12-19 01:15:00
-      image:
-        - /img/avatar.jpg
-      from: 日常
-    - content: AI 六个时代知识图谱空间建好了，41 个节点 50 条因果线，系列视频按这个结构做。
-      date: 2026-12-19 01:05:00
-      image:
-        - /img/album/ai-six.jpg
-      from: AI科普
-    - content: 星露谷真人版资产定版，带对白 EP01 等额度恢复先测 6 镜口型声线。
-      date: 2026-12-18 23:50:00
-      image:
-        - /img/album/stardew-poster.jpg
-      from: AI短剧
-    - content: 信息看板数据质量修完：旧闻降级、官方源优先、简报同批。连用几天看看。
-      date: 2026-12-18 20:40:00
-      from: 产品
+  home_essay: false
+  essay_list: []

@@ -5,6 +5,6 @@ type: essay
 keywords: 即刻说说,动态
 description: 记录每天折腾的小事
 updated: 2026-12-19 11:20:00
-top_img: /img/banner.jpg
+top_img: false
 comments: true
 ---
