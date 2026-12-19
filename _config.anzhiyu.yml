@@ -1024,21 +1024,21 @@ home_top:
   subTitle: 生活没烦恼。
   siteText: gukeyang.github.io
   category:
-    - name: AI短剧
-      path: /categories/AI短剧/
-      shadow: var(--anzhiyu-shadow-blue)
-      class: blue
-      icon: anzhiyu-icon-dove
     - name: Java
       path: /categories/Java/
       shadow: var(--anzhiyu-shadow-red)
       class: red
       icon: anzhiyu-icon-fire
-    - name: 副业
-      path: /categories/副业/
+    - name: AI
+      path: /categories/AI/
+      shadow: var(--anzhiyu-shadow-blue)
+      class: blue
+      icon: anzhiyu-icon-lightbulb
+    - name: 娱乐
+      path: /categories/娱乐/
       shadow: var(--anzhiyu-shadow-green)
       class: green
-      icon: anzhiyu-icon-book
+      icon: anzhiyu-icon-music
   default_descr: 再怎么看我也不知道怎么描述它的啦！
   swiper:
     enable: true

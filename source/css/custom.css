@@ -30,3 +30,6 @@ html:not([data-theme=dark]) body,html:not([data-theme=dark]) #web_bg{background:
 /* 公告第三行保持同一行，避免 Ctrl/F5 被拆开 */
 #aside-content .card-announcement .announcement-refresh{white-space:nowrap}
 #aside-content .card-announcement .announcement-refresh kbd{margin:0 2px;padding:1px 4px}
+
+/* 随便逛逛悬停遮罩调淡：主题默认 #4259efdd(87%) -> 72% */
+#random-banner:hover #random-hover{background:rgba(66,89,239,.72)!important}
