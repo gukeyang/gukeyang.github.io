@@ -1,0 +1,13 @@
+{
+  "name": "Su的小站",
+  "short_name": "Su的小站",
+  "description": "Su的博客：AI短剧、Java、副业探索与随笔",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2e67d3",
+  "icons": [
+    {"src": "/img/icon/192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/img/icon/512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
