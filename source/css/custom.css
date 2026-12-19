@@ -1,0 +1,20 @@
+/* Java后端技能墙 v3：深色协调底+大图标+名称 */
+#skills-tags-group-all .tags-group-icon{flex-direction:column;gap:6px;border:1px solid rgba(255,255,255,.08);box-shadow:0 10px 28px rgba(23,18,10,.28),inset 0 1px 0 rgba(255,255,255,.10);transition:transform .3s ease,box-shadow .3s ease}
+#skills-tags-group-all .tags-group-icon:hover{transform:translateY(-5px) scale(1.04);box-shadow:0 18px 38px rgba(23,18,10,.38),inset 0 1px 0 rgba(255,255,255,.14)}
+#skills-tags-group-all .tags-group-icon img{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+#skills-tags-group-all .tags-group-icon[data-name="Kafka"] img{filter:invert(1) drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+#skills-tags-group-all .tags-group-icon[data-name="MySQL"] img{filter:brightness(1.7) drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+#skills-tags-group-all .skill-name{font-size:13px;font-weight:700;letter-spacing:.02em;color:rgba(255,255,255,.92);line-height:1;white-space:nowrap}
+#skills-tags-group-all .tags-group-wrapper:hover{animation-play-state:paused}
+@media(max-width:768px){#skills-tags-group-all .tags-group-icon{width:96px;height:96px;border-radius:24px}#skills-tags-group-all .tags-group-icon img{width:56px;height:56px}#skills-tags-group-all .skill-name{font-size:11px}}
+/* 技能图标对比度 v4：关于页+首页通用，不依赖JS加的data-name */
+#skills-tags-group-all .tags-group-icon{width:124px;height:124px;padding:10px 6px;box-sizing:border-box}
+#skills-tags-group-all .tags-group-icon img{width:68px;height:68px;flex:none}
+#skills-tags-group-all .tags-group-icon img[title="Docker"]{transform:scale(1.45);filter:saturate(1.3) brightness(1.15) drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+#skills-tags-group-all .tags-group-icon img[title="Nginx"]{width:84px}
+#skills-tags-group-all .tags-group-icon img[title="Linux"]{background:radial-gradient(circle at 50% 42%,#ffffff 0 58%,rgba(255,255,255,.85) 72%,rgba(255,255,255,0) 78%);border-radius:50%;padding:6px;box-sizing:border-box}
+#skills-tags-group-all .tags-group-icon img[title="IDEA"]{filter:drop-shadow(0 0 6px rgba(255,255,255,.45))}
+#skills-tags-group-all .tags-group-icon img[title="Java"]{filter:brightness(1.25) saturate(1.2) drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+#skills-tags-group-all .skill-name{display:block;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+@media(max-width:768px){#skills-tags-group-all .tags-group-icon{width:100px;height:100px}#skills-tags-group-all .tags-group-icon img{width:54px;height:54px}#skills-tags-group-all .tags-group-icon img[title="Nginx"]{width:68px}}
+/* 关于页：大圆头像+漂浮标签气泡 */

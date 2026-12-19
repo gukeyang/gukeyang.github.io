@@ -1,0 +1,50 @@
+- class_name: Java后端工具
+  creativity_list:
+    - name: Java
+      color: 'linear-gradient(145deg,#3d2a16,#211710)'
+      icon: /img/skills/java-original.svg
+    - name: IDEA
+      color: 'linear-gradient(145deg,#2c2140,#1a1526)'
+      icon: /img/skills/idea.svg
+    - name: Spring Boot
+      color: 'linear-gradient(145deg,#24381c,#151f11)'
+      icon: /img/skills/spring-original.svg
+    - name: MyBatis
+      color: 'linear-gradient(145deg,#3d1a24,#221016)'
+      icon: /img/skills/mybatis.svg
+    - name: MySQL
+      color: 'linear-gradient(145deg,#17303d,#101d26)'
+      icon: /img/skills/mysql-original.svg
+    - name: Redis
+      color: 'linear-gradient(145deg,#3d1c18,#241110)'
+      icon: /img/skills/redis-original.svg
+    - name: Maven
+      color: 'linear-gradient(145deg,#33241f,#1f1512)'
+      icon: /img/skills/maven.svg
+    - name: RabbitMQ
+      color: 'linear-gradient(145deg,#3d2a16,#241810)'
+      icon: /img/skills/rabbitmq.svg
+    - name: Kafka
+      color: 'linear-gradient(145deg,#2a2e38,#171a21)'
+      icon: /img/skills/kafka.svg
+    - name: Elasticsearch
+      color: 'linear-gradient(145deg,#17363a,#101f22)'
+      icon: /img/skills/elasticsearch.svg
+    - name: Docker
+      color: 'linear-gradient(145deg,#17304a,#101c2b)'
+      icon: /img/skills/docker-original.svg
+    - name: Nginx
+      color: 'linear-gradient(145deg,#1c3826,#111f16)'
+      icon: /img/skills/nginx.svg
+    - name: Linux
+      color: 'linear-gradient(145deg,#33302a,#1e1c18)'
+      icon: /img/skills/linux.svg
+    - name: Git
+      color: 'linear-gradient(145deg,#3d2418,#24150e)'
+      icon: /img/skills/git-original.svg
+    - name: Postman
+      color: 'linear-gradient(145deg,#3d2817,#24170e)'
+      icon: /img/skills/postman.svg
+    - name: Jenkins
+      color: 'linear-gradient(145deg,#2c2a33,#1a191f)'
+      icon: /img/skills/jenkins.svg
