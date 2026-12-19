@@ -1,13 +1,13 @@
 ---
-title: 热门建站搭配调研：9 种风格，带截图、演示和官网
+title: 热门建站搭配调研：35 种风格，带截图、演示和官网
 date: 2026-12-19 14:55:00
-updated: 2026-12-19 14:55:00
+updated: 2026-12-19 15:10:00
 categories: 建站
 tags: [建站, Hexo, Hugo, Astro, 博客]
 cover: /img/cover/site-styles.jpg
 top_img: /img/cover/site-styles.jpg
-description: 搭完自己的博客后，我把现在比较火的建站搭配调研了一遍：Hexo 的 Butterfly、安知鱼、Fluid、NexT，Hugo 的 PaperMod、Stack，Astro 的 AstroPaper，还有 VitePress 和 Halo。每种都附截图、演示页和官网链接，最后按人群给选型建议。
-keywords: 建站,博客,Hexo,Butterfly,安知鱼,Hugo,PaperMod,Astro,VitePress,Halo
+description: 搭完自己的博客后，我把现在比较火的建站搭配尽量全地调研了一遍，共 35 种：Hexo 十几个主题、Hugo、Astro、Jekyll、WordPress、Typecho、Ghost、Halo、NotionNext、Docusaurus、MkDocs、Quartz、Zola、Valaxy、Nextra 等。每种都附截图、演示页和官网链接，最后按人群给选型建议。
+keywords: 建站,博客,Hexo,Butterfly,安知鱼,Stellar,Redefine,Hugo,Astro,WordPress,Typecho,Ghost,NotionNext,Docusaurus,Quartz
 comments: true
 toc: true
 toc_number: false
@@ -19,14 +19,14 @@ sticky: 90
 swiper_index: 2
 top_group_index: 2
 main_color: '#425AEF'
-ai: 热门建站搭配调研：9 种风格逐个介绍，附官方预览截图、演示页和官网链接，最后按人群给选型建议，并说明我为什么选 Hexo 加安知鱼。
+ai: 热门建站搭配调研：35 种风格逐个介绍，涵盖 Hexo 主题群、动态 CMS、NotionNext 和各静态框架，附官方预览截图、演示页和官网链接，最后按人群给选型建议，并说明我为什么选 Hexo 加安知鱼。
 ---
 
 上一篇写了我自己搭博客的全流程：Hexo + 安知鱼。搭之前我其实纠结过选什么，搭完之后干脆把现在比较火的搭配都调研了一遍，记成这篇。
 
 先说清一个概念：**建站搭配 = 框架 + 主题**。框架负责把 Markdown 文章生成网页（或者提供后台），主题负责长什么样。同一框架换主题，风格能差很远；不同框架，写文章和部署的方式也不一样。
 
-下面 9 种，按风格从花哨到极简排。Star 数是我 2026-12-19 在 GitHub 上查的，截图是各主题官方仓库的预览图（安知鱼那张是我自己博客的截图）。
+下面一共 35 种，尽量把比较火的都收进来：先是我重点看的 9 种，再补 Hexo 更多主题、动态 CMS、NotionNext 和其他静态框架。Star 数是我 2026-12-19 在 GitHub 上实查的，截图是各主题官方仓库/官网的预览图，少数官方图失效的用了演示站截图（安知鱼那张是我自己博客的截图）。
 
 ## 一览表
 
@@ -41,6 +41,32 @@ ai: 热门建站搭配调研：9 种风格逐个介绍，附官方预览截图�
 | Astro + AstroPaper | 现代极简 | 不需要 | 中 | 懂前端、追新 |
 | VitePress | 文档风 | 不需要 | 中 | 知识库/项目文档 |
 | Halo | 动态 CMS、带后台 | 需要 | 中 | 不想碰代码、要后台 |
+| Hexo + Stellar | 知识库/专栏 | 不需要 | 中 | 博客+笔记+文档一站 |
+| Hexo + Redefine | 简洁现代 | 不需要 | 低 | 现代简洁、功能不弱 |
+| Hexo + Icarus | 三栏组件 | 不需要 | 中 | 爱拼侧边栏组件 |
+| Hexo + Matery | Material 卡片 | 不需要 | 低 | 杂志卡片（已停更慎选） |
+| Hexo + Volantis | 高度可定制 | 不需要 | 高 | 排版折腾、内容门户 |
+| Hexo + Keep | 简单轻快 | 不需要 | 低 | 专注写作 |
+| Hexo + Yun | 可爱二次元 | 不需要 | 低 | 可爱风 |
+| Hexo + ShokaX | 二次元功能全 | 不需要 | 中 | 大图二次元 |
+| Hexo + Sakura | 樱花少女 | 不需要 | 中 | 粉色少女风 |
+| Hexo + Yilia | 简洁老牌 | 不需要 | 低 | 怀旧（已停更） |
+| WordPress | 全球霸主、全能 | 需要 | 低 | 商城/会员/零代码 |
+| WordPress + Argon | 中文清爽 | 需要 | 低 | WP 想要博客风 |
+| Typecho | 极致轻量 | 需要 | 低 | 便宜 PHP 主机 |
+| Ghost | 现代出版/订阅 | 需要 | 中 | Newsletter/付费专栏 |
+| NotionNext | Notion 写博客 | 不需要 | 低 | 重度 Notion 用户 |
+| Jekyll + Chirpy | 技术写作 | 不需要 | 中 | GitHub Pages 原生 |
+| Docusaurus | React 文档 | 不需要 | 中 | 开源项目文档 |
+| MkDocs Material | Python 文档 | 不需要 | 低 | Python 文档/知识库 |
+| Quartz | 数字花园 | 不需要 | 中 | Obsidian 公开笔记 |
+| Zola | 单文件极速 | 不需要 | 中 | 讨厌依赖地狱 |
+| Astro + Fuwari | 清新卡片 | 不需要 | 低 | Astro 二次元清新 |
+| Astro + Pure | 简洁克制 | 不需要 | 中 | Astro 简洁风 |
+| Hugo + Blowfish | 个人站全能 | 不需要 | 中 | 主页+博客+作品集 |
+| Hugo + Even | 中文极简 | 不需要 | 中 | Hugo 中文极简 |
+| Valaxy | Vue 静态博客 | 不需要 | 中 | Vue 开发者尝鲜 |
+| Nextra | Next.js 文档 | 不需要 | 中 | React 开发者 |
 
 ## 1. Hexo + Butterfly：功能最全的六边形战士
 
@@ -163,6 +189,361 @@ VitePress 是 Vue 团队做的，GitHub 约 18.6k Star，本职是文档站：�
 
 **适合**：不想碰代码和命令行、想要后台、愿意出服务器钱的人。WordPress 也是这个路子，生态更大但更重。
 
+
+## Hexo 更多主题：同一个框架，风格差很远
+
+Hexo 是中文博客圈主题最多的框架，下面这些都是长期有人用、GitHub 上查得到、能看演示的。Star 数同样是 2026-12-19 实查。
+
+## 10. Hexo + Stellar：博客 + 知识库 + 专栏，一站搞定
+
+![Stellar 官方预览](/img/site-styles/stellar.jpg)
+
+Stellar（约 2.1k Star）是 xaoxuu 做的综合型主题：普通博客、Wiki 知识库、专栏、笔记本四套内容系统共用一套导航和搜索，内置大量标签组件（时间线、站点卡片、图库等）。设计理念是「在纷繁中建立秩序」，留白多、信息密度低，看着很高级。
+
+缺点：功能体系庞大，配置概念多，新手容易被 Wiki/专栏/笔记本绕晕；只想写几篇文章的话有点杀鸡用牛刀。
+
+- 演示/文档：[xaoxuu.com/wiki/stellar](https://xaoxuu.com/wiki/stellar/)
+- 仓库：[github.com/xaoxuu/hexo-theme-stellar](https://github.com/xaoxuu/hexo-theme-stellar)
+
+**适合**：想把博客 + 笔记 + 项目文档放一个站的人。
+
+## 11. Hexo + Redefine：简洁现代，近两年很火
+
+![Redefine 官方预览](/img/site-styles/redefine.jpg)
+
+Redefine（约 2.0k Star）源自 Keep 主题的早期版本再打磨：简洁、快速、纯粹，但功能不弱——笔记模块、说说、友链页、公式、Mermaid、明暗模式、本地搜索都有，文档写得很全，npm 安装更新方便。
+
+缺点：生态和教程量还比不上 Butterfly；有些高级玩法要看英文文档。
+
+- 演示：[redefine.ohevan.com](https://redefine.ohevan.com)
+- 文档：[redefine-docs.ohevan.com](https://redefine-docs.ohevan.com/)
+- 仓库：[github.com/EvanNotFound/hexo-theme-redefine](https://github.com/EvanNotFound/hexo-theme-redefine)
+
+**适合**：喜欢现代简洁风、又不想功能太少的人。
+
+## 12. Hexo + Icarus：三栏布局，组件拼装
+
+![Icarus 官方预览](/img/site-styles/icarus.jpg)
+
+Icarus（约 6.6k Star）是 Hexo 老牌高星主题，Bulma CSS 驱动，三栏布局，左右侧边栏的组件（目录、标签云、最新文章、社交链接等）可以自由拼装、调位置，搜索和评论系统支持很全，英文文档质量很高。
+
+缺点：三栏在窄屏上显得挤；默认长相偏「工具感」，颜值要自己调。
+
+- 演示：[ppoffice.github.io/hexo-theme-icarus](https://ppoffice.github.io/hexo-theme-icarus/)
+- 仓库：[github.com/ppoffice/hexo-theme-icarus](https://github.com/ppoffice/hexo-theme-icarus)
+
+**适合**：喜欢三栏信息流、爱拼组件的技术博主。
+
+## 13. Hexo + Matery：Material 卡片杂志风
+
+![Matery 演示站截图](/img/site-styles/matery.jpg)
+
+Matery（约 5.4k Star）是 Material Design 卡片网格布局，文章以封面卡片排布，像杂志首页，带搜索、公式、字数统计和多种评论。曾经是很多人的入门首选。
+
+缺点：**维护基本停了**（仓库最后推送在 2024 年中），新版 Hexo 上可能要自己修兼容问题；选它要有心理准备。
+
+- 演示：[blinkfox.github.io](https://blinkfox.github.io/)
+- 仓库：[github.com/blinkfox/hexo-theme-matery](https://github.com/blinkfox/hexo-theme-matery)
+
+**适合**：就喜欢这个卡片长相、能接受自己修小毛病的人。新手慎选。
+
+## 14. Hexo + Volantis：高度可定制，标签插件强
+
+![Volantis 官方预览](/img/site-styles/volantis.jpg)
+
+Volantis（约 2.2k Star）主打多布局 + 强标签插件系统：文章里能插各种排版组件（选项卡、时间线、图库、按钮等），侧边栏组件也能自由组合，适合把博客做成内容门户。Stellar 的作者 xaoxuu 以前也参与过这一脉。
+
+缺点：可定制意味着配置复杂，文档量大，新手上手慢。
+
+- 演示/官网：[volantis.js.org](https://volantis.js.org)
+- 仓库：[github.com/volantis-x/hexo-theme-volantis](https://github.com/volantis-x/hexo-theme-volantis)
+
+**适合**：爱折腾排版、想把博客做成杂志/门户的人。
+
+## 15. Hexo + Keep：简单轻快，专注写作
+
+![Keep 演示站截图](/img/site-styles/keep.jpg)
+
+Keep（约 1.4k Star）口号是「简单、轻快，让你更专注于写作」：没有花哨组件，排版干净，明暗模式、搜索、目录这些刚需都有，Redefine 就是从它演化出来的。
+
+缺点：功能克制，想要相册、说说这类组件没有。
+
+- 演示：[xpoet.cn](https://xpoet.cn)
+- 文档：[keep-docs.xpoet.cn](https://keep-docs.xpoet.cn/)
+- 仓库：[github.com/XPoet/hexo-theme-keep](https://github.com/XPoet/hexo-theme-keep)
+
+**适合**：只想安安静静写字、喜欢极简排版的人。
+
+## 16. Hexo + Yun：可爱二次元风
+
+![Yun 官方预览](/img/site-styles/yun.jpg)
+
+Yun（约 1.5k Star）作者云游君，自称「对可爱自以为是」：圆润的卡片、活泼的配色和动画，二次元氛围拉满，功能上搜索、评论、明暗模式齐全。作者还做了 Valaxy（下面第 34 种）。
+
+缺点：风格太鲜明，不喜欢可爱风的人会觉得幼稚；更新节奏看作者心情。
+
+- 演示：[yun.yunyoujun.cn](https://yun.yunyoujun.cn)
+- 仓库：[github.com/YunYouJun/hexo-theme-yun](https://github.com/YunYouJun/hexo-theme-yun)
+
+**适合**：二次元、可爱风爱好者。
+
+## 17. Hexo + ShokaX：二次元 + 功能全
+
+![ShokaX 文档站截图](/img/site-styles/shokax.jpg)
+
+Shoka 是曾经很火的二次元风 Hexo 主题（原作者已停更），ShokaX（约 0.5k Star）是社区续命版：大图头图、音乐播放器、追番、说说、Pjax 无刷新，视觉冲击力强。
+
+缺点：Star 和社区规模小，遇到问题搜答案难；配置项多。
+
+- 文档/演示：[docs.shokax.kaitaku.xyz](https://docs.shokax.kaitaku.xyz/)
+- 仓库：[github.com/theme-shoka-x/hexo-theme-shokax](https://github.com/theme-shoka-x/hexo-theme-shokax)
+
+**适合**：喜欢二次元大图风、愿意折腾的人。
+
+## 18. Hexo + Sakura：樱花少女风
+
+![Sakura 仓库预览](/img/site-styles/sakura.jpg)
+
+Sakura（约 0.7k Star）是经典的樱花/少女风主题：粉色调、飘落花瓣、大图横幅，在二次元博客圈流传很广，各种魔改版也多。
+
+缺点：原版维护不活跃，版本碎片化，找教程要认准版本。
+
+- 仓库：[github.com/honjun/hexo-theme-sakura](https://github.com/honjun/hexo-theme-sakura)
+
+**适合**：就想要樱花少女风、能接受自己修兼容的人。
+
+## 19. Hexo + Yilia：简洁优雅的老前辈
+
+![Yilia 仓库预览](/img/site-styles/yilia.jpg)
+
+Yilia（约 8.3k Star）是 Hexo 早期最火的主题之一，左栏头像 + 右栏文章流，简洁优雅，很多老博客还在用。Star 数说明它当年的地位。
+
+缺点：基本停更（最后推送 2024 年），功能停留在老时代，新手不建议新装。
+
+- 仓库：[github.com/litten/hexo-theme-yilia](https://github.com/litten/hexo-theme-yilia)
+
+**适合**：怀旧，或者已经在用不想换的人。新装选 Keep/Redefine 更好。
+
+## 动态 CMS：有后台、要服务器
+
+前面 Halo 也是这一类。下面三个是动态站的主流，写文章在网页后台点，不用 Git，但要服务器（或付费托管）、要维护、要防攻击。
+
+## 20. WordPress：全球建站霸主，什么都能做
+
+![WordPress 官网](/img/site-styles/wordpress.jpg)
+
+WordPress 是全球用得最多的建站系统（占全部网站四成左右，GitHub 镜像约 21.6k Star）：主题和插件生态大到离谱，博客、商城、论坛、企业站都能拼出来，教程全网都是，后台可视化编辑，零代码也能玩。
+
+缺点：重。插件装多了慢、容易冲突，安全漏洞和垃圾评论要长期维护；免费托管版 WordPress.com 功能受限，自建要服务器。
+
+- 官网：[wordpress.org](https://wordpress.org)
+- 主题库：[wordpress.org/themes](https://wordpress.org/themes/)
+- 仓库镜像：[github.com/WordPress/WordPress](https://github.com/WordPress/WordPress)
+
+**适合**：想做的不只是博客、要商城/会员/多语言，或者完全不想碰代码的人。
+
+## 21. WordPress + Argon：中文圈好看的 WP 主题
+
+![Argon 官方预览](/img/site-styles/argon.jpg)
+
+Argon（约 5.6k Star）是中文开发者做的 WordPress 主题，轻盈简洁，带说说、友链、明暗模式、代码高亮等博客向功能，是「用 WordPress 但想要 Hexo 那种清爽感」的常见选择。
+
+缺点：还是 WordPress 的底子，服务器和维护成本都在。
+
+- 演示：[archive-blog.s23.moe](https://archive-blog.s23.moe)
+- 仓库：[github.com/solstice23/argon-theme](https://github.com/solstice23/argon-theme)
+
+**适合**：已经选了 WordPress、想要中文博客风主题的人。
+
+## 22. Typecho：极致轻量的国产博客
+
+![Typecho 官方截图](/img/site-styles/typecho.jpg)
+
+Typecho（约 12.5k Star）是国产轻量博客程序：7 张数据表、代码不足 400KB，原生 Markdown，后台简洁，低配主机也跑得飞快，中文社区主题不少（Handsome、Joe 等）。PHP 环境几乎所有主机都支持。
+
+缺点：生态比 WordPress 小很多，插件和主题选择有限；更新节奏慢。
+
+- 官网：[typecho.org](https://typecho.org)
+- 仓库：[github.com/typecho/typecho](https://github.com/typecho/typecho)
+
+**适合**：有便宜 PHP 主机、想要后台、只写博客的人。
+
+## 23. Ghost：现代出版平台，会员订阅内置
+
+![Ghost 官网](/img/site-styles/ghost.jpg)
+
+Ghost（约 56.1k Star）是 Node.js 写的现代出版平台，编辑器体验一流，原生支持会员、邮件订阅、付费内容，默认主题 Source 设计感很强。很多独立作者和媒体用它做 Newsletter + 博客。
+
+缺点：自建要 Node 服务器，部署比 PHP 麻烦；中文生态弱；官方托管 Ghost(Pro) 要付费。
+
+- 官网：[ghost.org](https://ghost.org)
+- 仓库：[github.com/TryGhost/Ghost](https://github.com/TryGhost/Ghost)
+
+**适合**：认真做内容出版、想搞订阅/付费专栏的人。
+
+## 用 Notion 写博客
+
+## 24. NotionNext：在 Notion 里写，自动变博客
+
+![NotionNext 作者站](/img/site-styles/notionnext.jpg)
+
+NotionNext（约 12.0k Star）用 Next.js + Notion API：文章写在 Notion 里，部署到 Vercel 就变成博客，不用服务器、不用 Git，支持多主题切换（Next/Medium/Hexo 等风格），评论可接 giscus 等。中文教程非常多。
+
+缺点：命脉在 Notion 和 Vercel 上，Notion 改 API、图片链接过期都可能出问题；自定义深度不如自己写代码的静态站；国内访问 Vercel 速度看运气。
+
+- 演示：[preview.tangly1024.com](https://preview.tangly1024.com/)
+- 文档：[notionnext.tangly1024.com](https://notionnext.tangly1024.com)
+- 仓库：[github.com/tangly1024/NotionNext](https://github.com/tangly1024/NotionNext)
+
+**适合**：重度 Notion 用户、不想碰代码和 Git 的人。
+
+## 其他静态框架：各有绝活
+
+## 25. Jekyll + Chirpy：GitHub Pages 原生，技术写作风
+
+![Chirpy 官方预览](/img/site-styles/chirpy.jpg)
+
+Jekyll 是静态博客的鼻祖（约 51.8k Star，Ruby 写的），GitHub Pages 原生支持，推上去自动构建。Chirpy（约 10.4k Star）是它最火的技术博客主题：目录、搜索、公式、代码高亮、PWA 全有，排版专业。
+
+缺点：Ruby 环境本地安装劝退不少人；构建速度慢，文章多了明显。
+
+- 演示：[chirpy.cotes.page](https://chirpy.cotes.page)
+- 仓库：[github.com/cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
+- Jekyll 官网：[jekyllrb.com](https://jekyllrb.com)
+
+**适合**：想用 GitHub Pages 原生构建、写技术长文的人。
+
+## 26. Docusaurus：React 文档站天花板
+
+![Docusaurus 官网](/img/site-styles/docusaurus.jpg)
+
+Docusaurus（约 66.9k Star）是 Meta 做的 React 文档框架：版本管理、多语言、搜索、MDX（Markdown 里写 React 组件）全家桶，很多开源项目文档都用它。也能做博客，但博客是附赠功能。
+
+缺点：重，Node 依赖一大堆；纯博客用它有点大炮打蚊子。
+
+- 官网/演示：[docusaurus.io](https://docusaurus.io)
+- 仓库：[github.com/facebook/docusaurus](https://github.com/facebook/docusaurus)
+
+**适合**：做开源项目文档、产品文档中心的人。
+
+## 27. MkDocs + Material：Python 圈的文档神器
+
+![MkDocs Material 官方截图](/img/site-styles/mkdocs.jpg)
+
+MkDocs Material（约 27.7k Star）是 Python 生态最火的文档主题：Material 设计、即时搜索、代码复制、明暗模式，配置简单到几行 YAML，FastAPI 等一堆项目文档在用。
+
+缺点：博客功能要靠插件补；定制上限不如 React 系。
+
+- 演示/文档：[squidfunk.github.io/mkdocs-material](https://squidfunk.github.io/mkdocs-material/)
+- 仓库：[github.com/squidfunk/mkdocs-material](https://github.com/squidfunk/mkdocs-material)
+
+**适合**：Python 开发者做文档/知识库。
+
+## 28. Quartz：Obsidian 笔记变数字花园
+
+![Quartz 官网](/img/site-styles/quartz.jpg)
+
+Quartz（约 13.7k Star）把 Markdown/Obsidian 笔记库变成网站：双链、关系图谱、全文搜索、悬浮预览，数字花园（Digital Garden）玩法就是它带火的。
+
+缺点：它更像「公开的笔记库」而不是传统博客，时间线、分类那套弱一些。
+
+- 官网/演示：[quartz.jzhao.xyz](https://quartz.jzhao.xyz)
+- 仓库：[github.com/jackyzha0/quartz](https://github.com/jackyzha0/quartz)
+
+**适合**：用 Obsidian 记笔记、想公开分享知识网络的人。
+
+## 29. Zola：单文件、极速、全内置
+
+![Zola 官网截图](/img/site-styles/zola.jpg)
+
+Zola（约 17.7k Star）是 Rust 写的静态生成器：一个二进制文件搞定一切，Sass、语法高亮、搜索、图片处理全内置，不用装一堆依赖，构建快。主题生态在慢慢长。
+
+缺点：中文主题和教程少，模板语法要重新学。
+
+- 官网：[getzola.org](https://www.getzola.org)
+- 仓库：[github.com/getzola/zola](https://github.com/getzola/zola)
+
+**适合**：讨厌依赖地狱、喜欢单文件工具的人。
+
+## 30. Astro + Fuwari：二次元清新卡片
+
+![Fuwari 官方预览](/img/site-styles/fuwari.jpg)
+
+Fuwari（约 5.2k Star）是 Astro 博客模板里的颜值担当：清新卡片、横幅图、明暗模式、搜索、归档，二次元氛围但不俗气，中文作者维护，配置简单。
+
+缺点：模板式项目，深度定制要改 Astro 组件代码。
+
+- 演示：[fuwari.vercel.app](https://fuwari.vercel.app)
+- 仓库：[github.com/saicaca/fuwari](https://github.com/saicaca/fuwari)
+
+**适合**：喜欢 Astro、想要清新二次元卡片风的人。
+
+## 31. Astro + Pure：简洁克制的 Astro 主题
+
+![Astro Pure 官方预览](/img/site-styles/astropure.jpg)
+
+Astro Theme Pure（约 1.1k Star）走简洁克制路线：排版干净、功能适中（搜索、目录、评论接入），中文作者，文档友好。
+
+缺点：Star 和社区还小，遇到问题主要靠看文档和源码。
+
+- 演示/文档：[astro-pure.js.org](https://astro-pure.js.org)
+- 仓库：[github.com/cworld1/astro-theme-pure](https://github.com/cworld1/astro-theme-pure)
+
+**适合**：想要 Astro + 简洁风、Fuwari 觉得太花的人。
+
+## 32. Hugo + Blowfish：功能丰富的个人站主题
+
+![Blowfish 官方预览](/img/site-styles/blowfish.jpg)
+
+Blowfish（约 3.0k Star）是 Hugo 里功能很全的个人网站主题：多作者、图库、时间线、图表、公式，Tailwind 驱动，定制自由度高，文档齐全。
+
+缺点：功能多配置也多；中文教程少。
+
+- 演示/文档：[blowfish.page](https://blowfish.page)
+- 仓库：[github.com/nunocoracao/blowfish](https://github.com/nunocoracao/blowfish)
+
+**适合**：用 Hugo 做个人主页 + 博客 + 作品集的人。
+
+## 33. Hugo + Even：中文极简老牌
+
+![Even 官方预览](/img/site-styles/even.jpg)
+
+Even（约 2.1k Star）是中文 Hugo 主题里的老牌极简派：黑白排版、目录、公式、评论接入，曾经很多中文 Hugo 博客用它。
+
+缺点：维护节奏慢，长相偏老派。
+
+- 演示：[hugo-theme-even.netlify.app](https://hugo-theme-even.netlify.app)
+- 仓库：[github.com/olOwOlo/hugo-theme-even](https://github.com/olOwOlo/hugo-theme-even)
+
+**适合**：Hugo + 中文极简，PaperMod 之外的另一个选择。
+
+## 34. Valaxy：Vue 写的静态博客框架
+
+![Valaxy 官网截图](/img/site-styles/valaxy.jpg)
+
+Valaxy（约 1.1k Star）是云游君（Yun 主题作者）做的 Vue 3 + Vite 静态博客框架，口号「为表达而生」，热更新快，主题和插件都是 Vue 生态的玩法，还紧跟 AI 工具链。
+
+缺点：年轻，生态和教程还在长，稳定性不如 Hexo/Hugo。
+
+- 官网/演示：[valaxy.site](https://valaxy.site)
+- 仓库：[github.com/YunYouJun/valaxy](https://github.com/YunYouJun/valaxy)
+
+**适合**：Vue 开发者、喜欢尝鲜的人。
+
+## 35. Nextra：Next.js 文档/博客框架
+
+![Nextra 官网截图](/img/site-styles/nextra.jpg)
+
+Nextra（约 14.0k Star）基于 Next.js：MDX 写作、文档主题和博客主题各一套，搜索、多语言、明暗模式齐全，Vercel 生态部署顺滑，不少开源项目文档在用。
+
+缺点：博客主题不如文档主题成熟；绑 Next.js，学习成本在那。
+
+- 官网/演示：[nextra.site](https://nextra.site)
+- 仓库：[github.com/shuding/nextra](https://github.com/shuding/nextra)
+
+**适合**：React/Next.js 开发者做文档站或博客。
+
+
 ## 怎么选：一句话版
 
 - **零基础、中文教程多** → Hexo + Butterfly
@@ -174,6 +555,17 @@ VitePress 是 Vue 团队做的，GitHub 约 18.6k Star，本职是文档站：�
 - **懂前端、追现代设计** → Astro + AstroPaper
 - **做文档/知识库** → VitePress
 - **要后台、不碰代码** → Halo（或 WordPress）
+- **博客 + 知识库一站** → Hexo + Stellar
+- **现代简洁新主题** → Hexo + Redefine / Keep
+- **二次元风** → Yun / ShokaX / Sakura / Fuwari
+- **什么都能做、零代码** → WordPress（主题选 Argon 更清爽）
+- **便宜主机 + 后台** → Typecho
+- **做订阅/付费专栏** → Ghost
+- **在 Notion 里写** → NotionNext
+- **项目文档** → Docusaurus / MkDocs Material / Nextra
+- **Obsidian 笔记公开** → Quartz
+- **单文件极速** → Zola
+- **Vue / React 开发者** → Valaxy / Nextra
 
 ## 我为什么选 Hexo + 安知鱼
 
