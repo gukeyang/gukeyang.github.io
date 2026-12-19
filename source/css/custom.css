@@ -60,3 +60,44 @@ body[data-type="music"] #an_music_bg{background-color:rgb(13,13,13)!important}
 .fcircle_page .author-content-item.fcirclePage{height:420px;border-radius:24px}
 .fcircle_page .author-content-item-title{font-size:56px!important;font-weight:800}
 @media(max-width:768px){#flink-banners .banners-title-big{font-size:34px}.fcircle_page .author-content-item-title{font-size:36px!important}.fcircle_page .author-content-item.fcirclePage{height:300px}#flink-banners #skills-tags-group-all .tags-group-icon{width:84px!important;height:84px!important}}
+
+/* === 友链/朋友圈复刻 xiowo 动效 === */
+#flink-banners{animation:su-slide-in .6s .1s backwards}
+@keyframes su-slide-in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+#flink-banners #skills-tags-group-all{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+#flink-banners .tags-group-wrapper{animation:rowup 60s linear infinite!important}
+#flink-banners #skills-tags-group-all:hover .tags-group-wrapper{animation-play-state:paused}
+#flink-banners .tags-group-icon{transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s}
+#flink-banners .tags-group-icon:hover{transform:scale(1.12) rotate(-3deg);box-shadow:0 14px 34px rgba(66,89,239,.35)!important;z-index:2}
+#flink-banners .skill-name{display:none!important}
+#flink-banners .banner-button{transition:all .3s}
+#flink-banners .banner-button:hover{transform:translateY(-2px)}
+.anzhiyu-flink-list .flink-list-item{animation:su-slide-in .55s backwards}
+.anzhiyu-flink-list .flink-list-item:nth-child(2){animation-delay:.06s}.anzhiyu-flink-list .flink-list-item:nth-child(3){animation-delay:.12s}.anzhiyu-flink-list .flink-list-item:nth-child(4){animation-delay:.18s}
+.flink-apply-checks{display:flex;flex-direction:column;gap:.55rem;margin:1rem 0}
+.flink-apply-checks label{display:flex;align-items:center;gap:.55rem;padding:.7rem 1rem;border:var(--style-border);border-radius:12px;background:var(--anzhiyu-card-bg);cursor:pointer;transition:all .25s}
+.flink-apply-checks label:hover{transform:translateX(4px);border-color:var(--anzhiyu-main)}
+.flink-apply-checks label:has(input:checked){background:rgba(66,89,239,.10);border-color:var(--anzhiyu-main)}
+.flink-apply-checks input{width:18px;height:18px;accent-color:#4259ef;cursor:pointer}
+.flink-apply-hint{transition:all .3s}
+.flink-apply-hint.ready{color:var(--anzhiyu-main);font-weight:700;transform:scale(1.02)}
+/* 钓鱼 */
+#random-post{transition:opacity .25s,transform .25s}
+#random-post.su-fading{opacity:0;transform:translateY(6px)}
+#random-post .su-random-avatar{width:22px;height:22px;border-radius:50%;vertical-align:-5px;margin:0 4px;object-fit:cover}
+.random-post-start i{display:inline-block;transition:transform .5s}
+.random-post-start.su-spinning i{transform:rotate(360deg)}
+/* 朋友圈横幅缓动 + 鱼塘卡片 */
+.fcircle_page .author-content-item.fcirclePage{animation:su-slide-in .6s .1s backwards;background-size:115%!important;transition:background-position 6s ease}
+.fcircle_page .author-content-item.fcirclePage:hover{background-position:center 42%!important}
+.su-fish-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:768px){.su-fish-grid{grid-template-columns:1fr}}
+.su-fish-card{position:relative;display:block;min-height:118px;padding:1.1rem 38% 1.1rem 1.2rem;border-radius:16px;overflow:hidden;background:var(--anzhiyu-card-bg);border:var(--style-border);box-shadow:var(--anzhiyu-shadow-border);color:inherit!important;text-decoration:none!important;opacity:0;transform:translateY(22px);transition:opacity .55s,transform .55s,box-shadow .3s,border-color .3s}
+.su-fish-card.su-in{opacity:1;transform:none}
+.su-fish-card:hover{transform:translateY(-4px);border-color:var(--anzhiyu-main);box-shadow:0 16px 36px rgba(66,89,239,.22)}
+.su-fish-cover{position:absolute;right:0;top:0;width:34%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1);-webkit-mask-image:linear-gradient(90deg,transparent,#000 28%);mask-image:linear-gradient(90deg,transparent,#000 28%)}
+.su-fish-card:hover .su-fish-cover{transform:scale(1.14)}
+.su-fish-title{color:var(--anzhiyu-fontcolor);font-weight:800;font-size:1.05rem;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.su-fish-meta{display:flex;align-items:center;gap:.45rem;margin-top:.7rem;opacity:.7;font-size:.86rem}
+.su-fish-meta img{width:22px;height:22px;border-radius:50%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){#flink-banners .tags-group-wrapper{animation:none!important}.su-fish-card{opacity:1;transform:none;transition:none}}

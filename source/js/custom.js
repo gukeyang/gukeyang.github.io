@@ -3,7 +3,7 @@ if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='mu
 (function(){
   function initSkills(){
     document.querySelectorAll('#about-page .author-img img').forEach(function(img){if(img.dataset.lazySrc){img.src=img.dataset.lazySrc;img.removeAttribute('data-lazy-src');}});
-    document.querySelectorAll('#skills-tags-group-all .tags-group-icon').forEach(function(tile){
+    document.querySelectorAll('#skills-tags-group-all .tags-group-icon:not(#flink-banners .tags-group-icon)').forEach(function(tile){
       var img=tile.querySelector('img');if(!img)return;
       if(img.dataset.lazySrc){img.src=img.dataset.lazySrc;img.removeAttribute('data-lazy-src');}
       var name=img.getAttribute('alt')||img.getAttribute('title')||'';
@@ -72,23 +72,71 @@ if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='mu
   document.addEventListener('pjax:complete',rename);
   document.addEventListener('DOMContentLoaded',rename);
 })();
-// 朋友圈鱼塘：本地 friends.json 渲染（无后端）
+// 友链/朋友圈复刻 xiowo：头像墙滚动、钓鱼刷新、鱼塘卡片、申请勾选
 (function(){
-  function render(){
-    var root=document.getElementById('hexo-circle-of-friends-root');
-    var rand=document.getElementById('random-post');
-    if(!root&&!rand)return;
-    fetch('/json/friends.json').then(function(r){return r.json()}).then(function(list){
-      if(rand&&list.length){
-        var p=list[Math.floor(Math.random()*list.length)];
-        rand.innerHTML='<div style="padding:.8rem 1rem;background:var(--anzhiyu-card-bg,#fff);border-radius:12px">挖掘时找到了来自友链 <b>'+p.author+'</b> 的文章：<a href="'+p.link+'" target="_blank">'+p.title+'</a></div>';
-      }
-      if(root){
-        var h='<h2 style="margin:.8rem 0">🐟 鱼塘</h2><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px">';
-        list.forEach(function(p){h+='<a href="'+p.link+'" target="_blank" style="display:block;padding:1rem;border-radius:14px;background:var(--anzhiyu-card-bg,#fff);box-shadow:0 2px 10px rgba(0,0,0,.06);color:inherit;text-decoration:none"><div style="font-weight:700;line-height:1.5">'+p.title+'</div><div style="opacity:.65;font-size:.85em;margin-top:.5rem">'+p.author+' · '+p.date+'</div></a>'});
-        root.innerHTML=h+'</div>';
-      }
+  var cache=null;
+  function esc(x){return String(x||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function load(){return cache?Promise.resolve(cache):fetch('/json/friends.json').then(function(r){return r.json()}).then(function(l){cache=l;return l})}
+  window.fetchRandomPost=function(){
+    var box=document.getElementById('random-post');if(!box)return;
+    var btn=document.querySelector('.random-post-start');
+    if(btn){btn.classList.remove('su-spinning');void btn.offsetWidth;btn.classList.add('su-spinning')}
+    box.classList.add('su-fading');
+    load().then(function(list){
+      if(!list.length)return;
+      var p=list[Math.floor(Math.random()*list.length)];
+      setTimeout(function(){
+        box.innerHTML='挖掘时找到了来自友链 <img class="su-random-avatar" src="'+esc(p.avatar)+'" alt="" onerror="this.style.display=\'none\'"> <b>'+esc(p.author)+'</b> 的文章：<a class="random-friends-post" href="'+esc(p.link)+'" target="_blank" rel="noopener">'+esc(p.title)+'</a>';
+        box.classList.remove('su-fading');
+      },240);
+    }).catch(function(){box.classList.remove('su-fading')});
+  };
+  function fish(){
+    var root=document.getElementById('hexo-circle-of-friends-root');if(!root||root.dataset.suDone)return;
+    load().then(function(list){
+      root.dataset.suDone='1';
+      var h='<h2 style="margin:.8rem 0">🐟 鱼塘</h2><div class="su-fish-grid">';
+      list.forEach(function(p){
+        h+='<a class="su-fish-card" href="'+esc(p.link)+'" target="_blank" rel="noopener">'
+          +'<img class="su-fish-cover" src="/img/wallpaper-cloud-sunset.jpg" alt="" loading="lazy">'
+          +'<div class="su-fish-title">'+esc(p.title)+'</div>'
+          +'<div class="su-fish-meta"><img src="'+esc(p.avatar)+'" alt="" onerror="this.style.display=\'none\'"><span>'+esc(p.author)+'</span><span>·</span><span>'+esc(p.date)+'</span></div></a>';
+      });
+      root.innerHTML=h+'</div>';
+      var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('su-in')},(i%4)*70);io.unobserve(e.target)}})},{threshold:.08});
+      root.querySelectorAll('.su-fish-card').forEach(function(c){io.observe(c)});
     }).catch(function(){});
   }
-  render(); document.addEventListener('pjax:complete',render);
+  function wall(){
+    var wrap=document.querySelector('#flink-banners .tags-group-wrapper');if(!wrap||wrap.dataset.suDone)return;
+    wrap.dataset.suDone='1';
+    wrap.querySelectorAll('.skill-name').forEach(function(n){n.remove()});
+    var pairs=[].slice.call(wrap.children);
+    if(!pairs.length)return;
+    var guard=0;
+    while(wrap.children.length<28&&guard++<10){pairs.forEach(function(n){wrap.appendChild(n.cloneNode(true))})}
+    // 横幅按钮：随机访问 + 申请友链（主题默认需后端才显示，这里用本站数据补齐）
+    var top=document.querySelector('#flink-banners .banner-top-box');
+    if(top&&!top.querySelector('.su-banner-btns')){
+      var links=[].slice.call(document.querySelectorAll('.anzhiyu-flink-list .cf-friends-link')).map(function(a){return a.href});
+      var g=document.createElement('div');g.className='banner-button-group su-banner-btns';
+      g.innerHTML='<a class="banner-button secondary no-text-decoration" href="javascript:void(0)"><span class="banner-button-text">随机访问</span></a>'
+        +'<a class="banner-button no-text-decoration" href="javascript:void(0)"><span class="banner-button-text">申请友链</span></a>';
+      g.children[0].onclick=function(){if(links.length)window.open(links[Math.floor(Math.random()*links.length)],'_blank')};
+      g.children[1].onclick=function(){var t=document.querySelector('.flink-apply-checks')||document.getElementById('post-comment');if(t)t.scrollIntoView({behavior:'smooth',block:'center'})};
+      top.appendChild(g);
+    }
+  }
+  function checks(){
+    var boxes=document.querySelectorAll('.flink-check'),hint=document.getElementById('flink-apply-hint');
+    if(!boxes.length||!hint||hint.dataset.suDone)return;hint.dataset.suDone='1';
+    boxes.forEach(function(b){b.addEventListener('change',function(){
+      var ok=[].every.call(boxes,function(x){return x.checked});
+      hint.classList.toggle('ready',ok);
+      hint.innerHTML=ok?'都符合啦，在下方评论区留言申请即可，添加后会自动订阅到友链朋友圈 🎉':'勾选上方的四个复选框即可申请友链 OvO';
+      if(ok){var c=document.getElementById('post-comment');if(c)setTimeout(function(){c.scrollIntoView({behavior:'smooth'})},600)}
+    })});
+  }
+  function init(){wall();checks();fish();if(document.getElementById('random-post')&&!document.getElementById('random-post').textContent.trim())fetchRandomPost()}
+  init();document.addEventListener('pjax:complete',init);document.addEventListener('DOMContentLoaded',init);
 })();
