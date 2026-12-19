@@ -66,7 +66,7 @@ copy:
 #   name: link || icon
 social:
   Github: https://github.com/gukeyang || anzhiyu-icon-github
-  博客: https://gukeyang.github.io || anzhiyu-icon-home
+  Bilibili: https://space.bilibili.com/1542898061 || anzhiyu-icon-bilibili
   RSS: /atom.xml || anzhiyu-icon-circle-dot
 
 # 作者卡片 状态
@@ -468,8 +468,9 @@ footer:
       - title: Github
         link: https://github.com/gukeyang
         icon: anzhiyu-icon-github
-      # - title: Bilibili
-      #   icon: anzhiyu-icon-bilibili
+      - title: Bilibili
+        link: https://space.bilibili.com/1542898061
+        icon: anzhiyu-icon-bilibili
       # - title: 抖音
       #   link: https://v.douyin.com/DwCpMEy/
       #   icon: anzhiyu-icon-tiktok
