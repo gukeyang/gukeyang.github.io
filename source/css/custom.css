@@ -219,3 +219,14 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
 /* 追番星星图本地化（插件写死jsdelivr，覆盖为本地） */
 .bangumi-starstop{background-image:url(/img/rate_star_2x.png)!important}
 .bangumi-starlight{background-image:url(/img/rate_star_2x.png)!important}
+/* 关于页优化：修遮字/统一蓝/克制动效 */
+#about-page .author-content-item.careers img{height:42%;object-fit:cover;object-position:center 65%;bottom:0;border-radius:0 0 24px 24px;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 38%);mask-image:linear-gradient(to bottom,transparent,#000 38%)}
+#about-page .author-content-item.careers .card-content{position:relative;z-index:2}
+#about-page .author-content-item.buff{background:linear-gradient(120deg,#4259ef 0,#7b5cff 100%);background-size:200%}
+#about-page .selfInfo .selfInfo-content{color:#4259ef!important}
+#about-page .skills #skills-tags-group-all{-webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent)}
+#about-page .comic-box .comic-item-cover img{width:100%;height:100%;object-fit:cover}
+#about-page .author-content-item.map .map-title{background:rgba(255,255,255,.82);padding:4px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+#about-page .author-content-item{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
+@media(hover:hover){#about-page .author-content-item:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(30,45,90,.14)}}
+@media(prefers-reduced-motion:reduce){#about-page .author-content-item{transition:none}#about-page .author-content-item:hover{transform:none}}

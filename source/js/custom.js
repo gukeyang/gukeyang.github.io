@@ -3,7 +3,7 @@ if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='mu
 if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='fcircle';
 (function(){
   function initSkills(){
-    document.querySelectorAll('#about-page .author-img img').forEach(function(img){if(img.dataset.lazySrc){img.src=img.dataset.lazySrc;img.removeAttribute('data-lazy-src');}});
+    document.querySelectorAll('#about-page .author-img img, #about-page .comic-item-cover img').forEach(function(img){if(img.dataset.lazySrc){img.src=img.dataset.lazySrc;img.removeAttribute('data-lazy-src');}});
     document.querySelectorAll('#skills-tags-group-all .tags-group-icon:not(#flink-banners .tags-group-icon)').forEach(function(tile){
       var img=tile.querySelector('img');if(!img)return;
       if(img.dataset.lazySrc){img.src=img.dataset.lazySrc;img.removeAttribute('data-lazy-src');}
