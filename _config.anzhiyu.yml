@@ -1300,9 +1300,9 @@ CDN:
     # fontawesome:
     # flickr_justified_gallery_js:
     # flickr_justified_gallery_css:
-    # aplayer_css:
-    # aplayer_js:
-    # meting_js:
+    aplayer_css: /css/vendor/APlayer.min.css
+    aplayer_js: /js/vendor/APlayer.min.js
+    meting_js: /js/vendor/Meting2.min.js
     # meting_api:
     # prismjs_js:
     # prismjs_lineNumber_js:
