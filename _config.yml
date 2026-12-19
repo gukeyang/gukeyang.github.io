@@ -148,7 +148,7 @@ bangumi:
 envelope_comment:
   enable: true
   custom_pic:
-    cover: /img/envelope/violet.jpg
+    cover: /img/envelope/misaka.webp
     line: /img/envelope/line.png
     beforeimg: /img/envelope/before.png
     afterimg: /img/envelope/after.png
