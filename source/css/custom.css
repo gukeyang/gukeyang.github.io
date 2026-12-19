@@ -18,3 +18,5 @@
 #skills-tags-group-all .skill-name{display:block;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 @media(max-width:768px){#skills-tags-group-all .tags-group-icon{width:100px;height:100px}#skills-tags-group-all .tags-group-icon img{width:54px;height:54px}#skills-tags-group-all .tags-group-icon img[title="Nginx"]{width:68px}}
 /* 关于页：大圆头像+漂浮标签气泡 */
+/* 第3步关于页：纯白底 */
+html:not([data-theme=dark]) body,html:not([data-theme=dark]) #web_bg{background:#ffffff!important}
