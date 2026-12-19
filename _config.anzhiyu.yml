@@ -575,7 +575,7 @@ google_adsense:
 # Verification (站长验证)
 # --------------------------------------
 
-site_verification: [] # 未做站长验证，清除xxx占位
+site_verification: false # 未做站长验证；false才能覆盖主题默认xxx占位（[]会被合并保留）
 
 # Beautify/Effect (美化/效果)
 # --------------------------------------
@@ -1100,10 +1100,10 @@ comment_barrage_config:
 nav_music:
   enable: true
   console_widescreen_music: false # 宽屏状态控制台显示音乐而不是标签 enable为true 控制台依然会显示
-  id: 8152976493
+  id: 5279377564
   server: netease
   volume: 0.7 # 默认音量
-  all_playlist: https://y.qq.com/n/ryqq/playlist/8802438608
+  all_playlist: https://music.163.com/playlist?id=5279377564
 
 # 路径为 /music 的音乐页面默认加载的歌单 1. nav_music 2. custom
 music_page_default: nav_music
