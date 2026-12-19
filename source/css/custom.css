@@ -101,3 +101,8 @@ body[data-type="music"] #an_music_bg{background-color:rgb(13,13,13)!important}
 .su-fish-meta{display:flex;align-items:center;gap:.45rem;margin-top:.7rem;opacity:.7;font-size:.86rem}
 .su-fish-meta img{width:22px;height:22px;border-radius:50%;object-fit:cover}
 @media(prefers-reduced-motion:reduce){#flink-banners .tags-group-wrapper{animation:none!important}.su-fish-card{opacity:1;transform:none;transition:none}}
+.su-fish-head{display:flex;align-items:baseline;gap:1rem;margin:.8rem 0}
+.su-fish-head h2{margin:0}
+.su-fish-stats{opacity:.6;font-size:.9rem}
+.su-fish-more{display:block;margin:1.2rem auto .4rem;padding:.65rem 2.2rem;border:var(--style-border);border-radius:999px;background:var(--anzhiyu-card-bg);color:var(--anzhiyu-fontcolor);font-weight:700;cursor:pointer;transition:all .3s}
+.su-fish-more:hover{background:var(--anzhiyu-main);color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(66,89,239,.3)}

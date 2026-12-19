@@ -91,20 +91,34 @@ if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='mu
       },240);
     }).catch(function(){box.classList.remove('su-fading')});
   };
+  var FALLBACK=['/img/wallpaper-cloud-sunset.jpg','/img/cover/site-styles-v3.jpg','/img/cover/hexo-anzhiyu-v3.jpg','/img/banner.jpg','/img/fanren-bg.jpg','/img/cover/gate.jpg','/img/cover/stardew.jpg','/img/zhengzhou-map.jpg'];
   function fish(){
     var root=document.getElementById('hexo-circle-of-friends-root');if(!root||root.dataset.suDone)return;
+    var tips=document.querySelector('.fcirclePage .author-content-item-tips');
+    if(tips)tips.textContent='朋友圈';
     load().then(function(list){
       root.dataset.suDone='1';
-      var h='<h2 style="margin:.8rem 0">🐟 鱼塘</h2><div class="su-fish-grid">';
-      list.forEach(function(p){
-        h+='<a class="su-fish-card" href="'+esc(p.link)+'" target="_blank" rel="noopener">'
-          +'<img class="su-fish-cover" src="/img/wallpaper-cloud-sunset.jpg" alt="" loading="lazy">'
+      var authors={};list.forEach(function(p){authors[p.author]=1});
+      var shown=10;
+      function card(p,i){
+        var cover=p.cover||FALLBACK[i%FALLBACK.length];
+        return '<a class="su-fish-card" href="'+esc(p.link)+'" target="_blank" rel="noopener">'
+          +'<img class="su-fish-cover" src="'+esc(cover)+'" alt="" loading="lazy" onerror="this.onerror=null;this.src=\''+FALLBACK[i%FALLBACK.length]+'\'">'
           +'<div class="su-fish-title">'+esc(p.title)+'</div>'
           +'<div class="su-fish-meta"><img src="'+esc(p.avatar)+'" alt="" onerror="this.style.display=\'none\'"><span>'+esc(p.author)+'</span><span>·</span><span>'+esc(p.date)+'</span></div></a>';
-      });
-      root.innerHTML=h+'</div>';
-      var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('su-in')},(i%4)*70);io.unobserve(e.target)}})},{threshold:.08});
-      root.querySelectorAll('.su-fish-card').forEach(function(c){io.observe(c)});
+      }
+      function render(){
+        var h='<div class="su-fish-head"><h2>🐟 鱼塘</h2><span class="su-fish-stats">共 '+list.length+' 篇文章 · '+Object.keys(authors).length+' 位友链博主</span></div><div class="su-fish-grid">';
+        list.slice(0,shown).forEach(function(p,i){h+=card(p,i)});
+        h+='</div>';
+        if(shown<list.length)h+='<button class="su-fish-more" type="button">加载更多</button>';
+        root.innerHTML=h;
+        var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('su-in')},(i%4)*70);io.unobserve(e.target)}})},{threshold:.08});
+        root.querySelectorAll('.su-fish-card').forEach(function(c){io.observe(c)});
+        var more=root.querySelector('.su-fish-more');
+        if(more)more.onclick=function(){shown+=10;render()};
+      }
+      render();
     }).catch(function(){});
   }
   function wall(){

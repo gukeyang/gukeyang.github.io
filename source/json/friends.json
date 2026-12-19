@@ -1,11 +1,75 @@
 [
  {
+  "title": "鱼鱼API 激活与使用指导",
+  "link": "https://blog.anheyu.com/posts/gJHa",
+  "date": "2026-06-07",
+  "author": "安知鱼",
+  "site": "https://blog.anheyu.com/",
+  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "cover": ""
+ },
+ {
+  "title": "Codex使用指南",
+  "link": "https://blog.anheyu.com/posts/Xtbx",
+  "date": "2026-06-07",
+  "author": "安知鱼",
+  "site": "https://blog.anheyu.com/",
+  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "cover": ""
+ },
+ {
+  "title": "Hexo Lost 41k GitHub Stars with One Command",
+  "link": "https://hexo.io/news/2026/05/08/hexo-lost-41k-github-stars-with-one-command/",
+  "date": "2026-05-08",
+  "author": "Hexo",
+  "site": "https://hexo.io/",
+  "avatar": "https://hexo.io/icon/favicon-196x196.png",
+  "cover": "https://hexo.io/news/2026/05/08/hexo-lost-41k-github-stars-with-one-command/star-history.webp"
+ },
+ {
+  "title": "鱼高高 - 一个无广告的微信小程序二维码生成器",
+  "link": "https://blog.anheyu.com/posts/MrnO",
+  "date": "2026-01-21",
+  "author": "安知鱼",
+  "site": "https://blog.anheyu.com/",
+  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "cover": ""
+ },
+ {
+  "title": "2026年度AI工具大分享 | 五大方向深度对比解析",
+  "link": "https://blog.anheyu.com/posts/ifDZ",
+  "date": "2026-01-19",
+  "author": "安知鱼",
+  "site": "https://blog.anheyu.com/",
+  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "cover": ""
+ },
+ {
+  "title": "Vue 3.6 Alien Signals 深度解析：信号驱动的响应式革命",
+  "link": "https://blog.anheyu.com/posts/P9N3",
+  "date": "2026-01-17",
+  "author": "安知鱼",
+  "site": "https://blog.anheyu.com/",
+  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "cover": ""
+ },
+ {
   "title": "封神！这款开源封面神器半分钟出图｜Easy_cover实测",
   "link": "http://blog.keaeye.fun/posts/EasyCover-Open-Source-Cover-Maker/",
   "date": "2026-01-02",
   "author": "Keaeye",
   "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
+  "avatar": "https://blog.keaeye.fun/favicon.ico",
+  "cover": "https://image.keaeye.fun/file/1767346805141_image.png"
+ },
+ {
+  "title": "深入解析 CSS text-box-trim：精确控制文本垂直间距的新方案",
+  "link": "https://blog.anheyu.com/posts/pHky",
+  "date": "2025-12-23",
+  "author": "安知鱼",
+  "site": "https://blog.anheyu.com/",
+  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "cover": ""
  },
  {
   "title": "自制高精度力反馈游戏方向盘：从零件到赛道的极致追求",
@@ -13,7 +77,44 @@
   "date": "2025-12-11",
   "author": "Keaeye",
   "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
+  "avatar": "https://blog.keaeye.fun/favicon.ico",
+  "cover": "https://image.keaeye.fun/file/1765429850907_1000030919.jpg"
+ },
+ {
+  "title": "小鱼起始页：致敬五年前的那份初心",
+  "link": "https://blog.anheyu.com/posts/TC1I",
+  "date": "2025-12-11",
+  "author": "安知鱼",
+  "site": "https://blog.anheyu.com/",
+  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "cover": ""
+ },
+ {
+  "title": "React 安全漏洞：一场连环翻车事故",
+  "link": "https://blog.anheyu.com/posts/Abs0",
+  "date": "2025-12-11",
+  "author": "安知鱼",
+  "site": "https://blog.anheyu.com/",
+  "avatar": "https://blog.anheyu.com/img/avatar.jpg",
+  "cover": ""
+ },
+ {
+  "title": "hexo 8.1.0 Released",
+  "link": "https://hexo.io/news/2025/10/26/hexo-8-1-0-released/",
+  "date": "2025-10-26",
+  "author": "Hexo",
+  "site": "https://hexo.io/",
+  "avatar": "https://hexo.io/icon/favicon-196x196.png",
+  "cover": ""
+ },
+ {
+  "title": "hexo 8.0.0 Released",
+  "link": "https://hexo.io/news/2025/09/16/hexo-8-0-0-released/",
+  "date": "2025-09-16",
+  "author": "Hexo",
+  "site": "https://hexo.io/",
+  "avatar": "https://hexo.io/icon/favicon-196x196.png",
+  "cover": ""
  },
  {
   "title": "没停更！最近在玩这些 DIY",
@@ -21,7 +122,8 @@
   "date": "2025-09-11",
   "author": "Keaeye",
   "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
+  "avatar": "https://blog.keaeye.fun/favicon.ico",
+  "cover": ""
  },
  {
   "title": "cloudflare封号事件",
@@ -29,7 +131,8 @@
   "date": "2025-07-31",
   "author": "Keaeye",
   "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
+  "avatar": "https://blog.keaeye.fun/favicon.ico",
+  "cover": "https://image.keaeye.fun/file/1753957898317_image.png"
  },
  {
   "title": "腾讯云 EdgeOne 深度测评：CDN 与 Pages 服务的实力表现",
@@ -37,7 +140,8 @@
   "date": "2025-07-14",
   "author": "Keaeye",
   "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
+  "avatar": "https://blog.keaeye.fun/favicon.ico",
+  "cover": "https://img1.keaeye.fun/img/hj2ax9_edgeone2.png"
  },
  {
   "title": "OnePlus13T刷入氧OS",
@@ -45,15 +149,8 @@
   "date": "2025-06-14",
   "author": "Keaeye",
   "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
- },
- {
-  "title": "《从你的全世界路过》观后感：爱情、友情与人生的交织",
-  "link": "http://blog.keaeye.fun/posts/I-Belonged-to-You/",
-  "date": "2025-06-07",
-  "author": "Keaeye",
-  "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
+  "avatar": "https://blog.keaeye.fun/favicon.ico",
+  "cover": "https://img1.keaeye.fun/img/7tkkgt_2025-06-14_231928_283.jpg"
  },
  {
   "title": "安知鱼主题个人卡片美化",
@@ -61,22 +158,61 @@
   "date": "2025-06-03",
   "author": "Keaeye",
   "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
+  "avatar": "https://blog.keaeye.fun/favicon.ico",
+  "cover": "https://img1.keaeye.fun/img/q5sul9_card.png"
  },
  {
-  "title": "借风而上，窥见生命的辽阔 —— 评《送我上青云》",
-  "link": "http://blog.keaeye.fun/posts/Movie-Chasing-Dreams/",
-  "date": "2025-05-31",
+  "title": "《从你的全世界路过》观后感：爱情、友情与人生的交织",
+  "link": "http://blog.keaeye.fun/posts/I-Belonged-to-You/",
+  "date": "2025-05-25",
   "author": "Keaeye",
   "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
+  "avatar": "https://blog.keaeye.fun/favicon.ico",
+  "cover": "https://img1.keaeye.fun/img/5fnqwo_p2384960367.webp"
  },
  {
-  "title": "酷态科：重新定义充电体验，解锁便捷用电新姿势",
-  "link": "http://blog.keaeye.fun/posts/Coolmi-kuke/",
-  "date": "2025-05-31",
-  "author": "Keaeye",
-  "site": "https://blog.keaeye.fun/",
-  "avatar": "https://blog.keaeye.fun/favicon.ico"
+  "title": "安知鱼主题美化及实用教程库",
+  "link": "https://blog.xiowo.net/posts/anzhiyu",
+  "date": "2025-01-16",
+  "author": "Mo的记事簿",
+  "site": "https://blog.xiowo.net/",
+  "avatar": "https://blog.xiowo.net/img/avatar.png",
+  "cover": ""
+ },
+ {
+  "title": "给群晖套件版Emby添加网络代理",
+  "link": "https://blog.xiowo.net/posts/f35ba82f",
+  "date": "2024-10-15",
+  "author": "Mo的记事簿",
+  "site": "https://blog.xiowo.net/",
+  "avatar": "https://blog.xiowo.net/img/avatar.png",
+  "cover": ""
+ },
+ {
+  "title": "保姆式Hexo博客搭建教程",
+  "link": "https://blog.xiowo.net/posts/e07a57ff",
+  "date": "2024-08-22",
+  "author": "Mo的记事簿",
+  "site": "https://blog.xiowo.net/",
+  "avatar": "https://blog.xiowo.net/img/avatar.png",
+  "cover": ""
+ },
+ {
+  "title": "类原生安卓网络和时间修复",
+  "link": "https://blog.xiowo.net/posts/2c81e055",
+  "date": "2024-07-17",
+  "author": "Mo的记事簿",
+  "site": "https://blog.xiowo.net/",
+  "avatar": "https://blog.xiowo.net/img/avatar.png",
+  "cover": ""
+ },
+ {
+  "title": "hexo 7.3.0 Released",
+  "link": "https://hexo.io/news/2024/07/02/hexo-7-3-0-released/",
+  "date": "2024-07-02",
+  "author": "Hexo",
+  "site": "https://hexo.io/",
+  "avatar": "https://hexo.io/icon/favicon-196x196.png",
+  "cover": ""
  }
 ]
