@@ -132,3 +132,10 @@ html[data-theme="dark"] body[data-type="fcircle"] #web_bg{background:#000!import
 .su-fish-pill{min-width:0}
 .su-fish-pill>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #hexo-circle-of-friends-root{width:100%;max-width:100%;overflow-x:hidden}
+
+/* 鱼塘显式分行（2026-12-19f）：flex 行容器，每行 3 张，顺序即 DOM 顺序，无空位 */
+.su-fish-rows{display:flex;flex-direction:column;gap:16px;width:100%;box-sizing:border-box}
+.su-fish-row{display:flex;gap:16px;width:100%;box-sizing:border-box}
+.su-fish-row>.su-fish-card{flex:1 1 0;min-width:0;width:auto!important;animation:none!important;opacity:1!important;visibility:visible!important;transform:none}
+.su-fish-row>.su-fish-card:hover{transform:translateY(-4px)}
+@media(max-width:768px){.su-fish-row{flex-direction:column}.su-fish-row>.su-fish-card{flex:none;width:100%!important}}
