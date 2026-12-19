@@ -239,14 +239,14 @@ post_copyright:
 
 # Sponsor/reward
 reward:
-  enable: false # Su暂未提供收款码，关闭打赏，避免默认二维码
+  enable: true
   QR_code:
-    - img: /img/avatar.jpg
-      link: https://github.com/gukeyang
-      text: GitHub
-    - img: /img/icon/192.png
-      link: /atom.xml
-      text: RSS订阅
+    - img: /img/reward/wechat.png
+      link:
+      text: 微信支付
+    - img: /img/reward/alipay.png
+      link:
+      text: 支付宝
 
 # Post edit
 # Easily browse and edit blog source code online.
