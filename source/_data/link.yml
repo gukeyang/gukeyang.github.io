@@ -1,0 +1,11 @@
+- class_name: 友情链接
+  class_desc: 欢迎交换友链
+  link_list:
+    - name: 安知鱼
+      link: https://blog.anheyu.com/
+      avatar: https://blog.anheyu.com/img/avatar.jpg
+      descr: 本站主题作者
+    - name: Hexo
+      link: https://hexo.io/
+      avatar: https://hexo.io/icon/favicon-196x196.png
+      descr: 博客框架
