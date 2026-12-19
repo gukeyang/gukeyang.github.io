@@ -1,5 +1,6 @@
 // 音乐馆：尽早设置 body type，深色全宽样式不依赖主题 CDN 脚本
 if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='music';
+if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='fcircle';
 (function(){
   function initSkills(){
     document.querySelectorAll('#about-page .author-img img').forEach(function(img){if(img.dataset.lazySrc){img.src=img.dataset.lazySrc;img.removeAttribute('data-lazy-src');}});
@@ -100,22 +101,22 @@ if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='mu
       root.dataset.suDone='1';
       var authors={};list.forEach(function(p){authors[p.author]=1});
       var shown=10;
+      var fallbacks=['/img/wallpaper-cloud-sunset.jpg','/img/banner.jpg','/img/fanren-bg.jpg','/img/album/gate.jpg','/img/album/chongqing.jpg'];
       function card(p,i){
         var h=hue(p.author||'鱼'),initial=esc((p.author||'鱼').charAt(0));
-        var cover=p.cover?'<img class="su-fish-cover" src="'+esc(p.cover)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'';
-        return '<a class="su-fish-card" href="'+esc(p.link)+'" target="_blank" rel="noopener">'
+        var fb=fallbacks[(h+i)%fallbacks.length];
+        var cover='<img class="su-fish-cover" src="'+esc(p.cover||fb)+'" data-fallback="'+fb+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.fallback&&this.src.indexOf(this.dataset.fallback)<0)this.src=this.dataset.fallback;else this.remove()">';
+        return '<a class="su-fish-card" style="animation-delay:'+((i%10)*45)+'ms" href="'+esc(p.link)+'" target="_blank" rel="noopener">'
           +'<div class="su-fish-body"><div class="su-fish-title">'+esc(p.title)+'</div>'
           +'<div class="su-fish-meta"><span class="su-fish-avatar" style="background:linear-gradient(135deg,hsl('+h+',65%,55%),hsl('+((h+50)%360)+',65%,45%))">'+initial+'<img src="'+esc(p.avatar)+'" alt="" referrerpolicy="no-referrer" onerror="this.remove()"></span><span>'+esc(p.author)+'</span><span>·</span><span>'+esc(p.date)+'</span></div></div>'
-          +'<div class="su-fish-coverwrap" style="background:linear-gradient(135deg,hsl('+h+',70%,72%),hsl('+((h+60)%360)+',70%,52%))"><span class="su-fish-initial">'+initial+'</span>'+cover+'</div></a>';
+          +'<div class="su-fish-coverwrap">'+cover+'</div></a>';
       }
       function render(){
-        var h='<div class="su-fish-head"><h2>🐟 鱼塘</h2><span class="su-fish-stats">共 '+list.length+' 篇文章 · '+Object.keys(authors).length+' 位友链博主</span></div><div class="su-fish-grid">';
+        var h='<div class="su-fish-head"><h2>🐟 鱼塘</h2></div><div class="su-fish-grid">';
         list.slice(0,shown).forEach(function(p,i){h+=card(p,i)});
         h+='</div>';
         if(shown<list.length)h+='<button class="su-fish-more" type="button">加载更多</button>';
         root.innerHTML=h;
-        var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('su-in')},(i%4)*70);io.unobserve(e.target)}})},{threshold:.08});
-        root.querySelectorAll('.su-fish-card').forEach(function(c){io.observe(c)});
         var more=root.querySelector('.su-fish-more');
         if(more)more.onclick=function(){shown+=10;render()};
       }
