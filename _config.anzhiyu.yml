@@ -784,7 +784,7 @@ aside:
 
   card_announcement:
     enable: true
-    content: 欢迎来到Su的小站：Java后端、AI短剧、副业探索。经常笑一笑，生活没烦恼。
+    content: '😉 你好哇，欢迎来到我的记事簿<br>❓ 如有问题欢迎评论区交流!<br>😫 页面异常？尝试 <kbd>Ctrl</kbd> + <kbd>F5</kbd>'
   card_weixin:
     enable: false # Su无公众号，关闭默认微信卡
     face:
