@@ -783,7 +783,7 @@ aside:
 
   card_announcement:
     enable: true
-    content: '😉 你好哇，欢迎来到我的记事簿<br>❓ 如有问题欢迎评论区交流!<br>😫 页面异常？尝试 <kbd>Ctrl</kbd> + <kbd>F5</kbd>'
+    content: '😉 你好哇，欢迎来到我的记事簿<br>❓ 如有问题欢迎评论区交流!<br><span class="announcement-refresh">😫 页面异常？尝试 <kbd>Ctrl</kbd>+<kbd>F5</kbd></span>'
   card_weixin:
     enable: false # Su无公众号，关闭默认微信卡
     face:

@@ -27,3 +27,6 @@ html:not([data-theme=dark]) body,html:not([data-theme=dark]) #web_bg{background:
 #page-header.not-home-page{background:linear-gradient(rgba(13,20,36,.62),rgba(13,20,36,.45)),url(/img/banner.jpg) center/cover no-repeat!important}
 #page-header.not-home-page #site-title{color:#fff!important;text-shadow:0 2px 12px rgba(0,0,0,.55)}
 #page-header.not-home-page #nav .site-page,#page-header.not-home-page #nav #site-name,#page-header.not-home-page #nav .nav-button a{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+/* 公告第三行保持同一行，避免 Ctrl/F5 被拆开 */
+#aside-content .card-announcement .announcement-refresh{white-space:nowrap}
+#aside-content .card-announcement .announcement-refresh kbd{margin:0 2px;padding:1px 4px}
