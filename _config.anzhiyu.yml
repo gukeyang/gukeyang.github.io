@@ -1229,7 +1229,7 @@ inject:
     - <link rel="stylesheet" href="/css/custom.css?v=20261219g">
 
   bottom:
-    - <script src="/js/custom.js?v=20261219g"></script>
+    - <script src="/js/custom.js?v=20261219h"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 

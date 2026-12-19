@@ -8,6 +8,6 @@ top_img: false
 comments: true
 ---
 
-欢迎留言。评论系统正在接入（giscus，基于 GitHub Discussions），开通后这里就能直接评论。
+欢迎留言。用 GitHub 账号登录就能在下方评论，交换友链也直接留言即可（附上站名、链接、头像、描述）。
 
-在此之前，想交换友链或聊合作，可以去 [GitHub](https://github.com/gukeyang) 找我。
+也可以去 [GitHub](https://github.com/gukeyang) 找我。

@@ -140,11 +140,20 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
   function wall(){
     var wrap=document.querySelector('#flink-banners .tags-group-wrapper');if(!wrap||wrap.dataset.suDone)return;
     wrap.dataset.suDone='1';
-    wrap.querySelectorAll('.skill-name').forEach(function(n){n.remove()});
-    var pairs=[].slice.call(wrap.children);
-    if(!pairs.length)return;
-    var guard=0;
-    while(wrap.children.length<28&&guard++<10){pairs.forEach(function(n){wrap.appendChild(n.cloneNode(true))})}
+    // 主题头像墙下标算错：友链少时只上墙前2家。这里读友链卡片数据重建，全部友链轮流上墙
+    var friends=[].slice.call(document.querySelectorAll('.anzhiyu-flink-list .cf-friends-link')).map(function(a){
+      var img=a.querySelector('img.cf-friends-avatar')||a.querySelector('img');
+      return {name:a.title||'',href:a.href,avatar:img?(img.getAttribute('cf-src')||img.getAttribute('data-lazy-src')||img.src):''};
+    }).filter(function(f){return f.avatar});
+    if(friends.length){
+      var pairHtml=function(a,b){
+        var icon=function(f){return '<a class="tags-group-icon no-text-decoration" href="'+esc(f.href)+'" title="'+esc(f.name)+'" target="_blank" rel="noopener"><img class="no-lightbox" title="'+esc(f.name)+'" src="'+esc(f.avatar)+'" alt="'+esc(f.name)+'" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'/img/wallpaper-cloud-sunset.jpg\'"></a>'};
+        return '<div class="tags-group-icon-pair">'+icon(a)+icon(b)+'</div>';
+      };
+      var half='';
+      for(var i=0;i<14;i++)half+=pairHtml(friends[(i*2)%friends.length],friends[(i*2+1)%friends.length]);
+      wrap.innerHTML=half+half; // 两半相同，rowup 滚动无缝
+    }
     // 横幅按钮：随机访问 + 申请友链（主题默认需后端才显示，这里用本站数据补齐）
     var top=document.querySelector('#flink-banners .banner-top-box');
     if(top&&!top.querySelector('.su-banner-btns')){

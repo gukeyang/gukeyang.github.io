@@ -6,4 +6,7 @@
   buttonText: 关于我
   limit: 20
   home_essay: false
-  essay_list: []
+  essay_list:
+    - content: 博客搭好了，Hexo + 安知鱼主题，折腾了一整天，总算像个样子了。以后这里记录每天的小事，经常笑一笑，生活没烦恼。
+      date: 2026-12-19 17:55:00
+      from: Su的小站
