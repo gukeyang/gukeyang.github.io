@@ -700,7 +700,7 @@ ClickShowText:
   mobile: false
 
 # Default display mode (网站默认的显示模式)
-# light (default) / dark
+# light (default) / dark；跟随系统由 darkmode.autoChangeMode: 1 实现
 display_mode: light
 
 # Beautify (美化页面显示)
