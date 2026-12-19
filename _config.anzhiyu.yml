@@ -158,12 +158,12 @@ cover:
   position: left
   # When cover is not set, the default cover is displayed (当没有设置cover时，默认的封面显示)
   default_cover:
-    - /img/cover/hello.jpg
+    - /img/default_cover.jpg
 
 # Replace Broken Images (替换无法显示的图片)
 error_img:
   flink: /img/avatar.jpg
-  post_page: /img/cover/hello.jpg
+  post_page: /img/default_cover.jpg
 
 # A simple 404 page
 error_404:

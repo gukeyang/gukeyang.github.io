@@ -4,8 +4,8 @@ date: 2026-12-19 14:37:00
 updated: 2026-12-19 14:37:00
 categories: Hexo
 tags: [Hexo, 安知鱼, 博客]
-cover: /img/banner.jpg
-top_img: /img/banner.jpg
+cover: /img/cover/hexo-anzhiyu.jpg
+top_img: /img/cover/hexo-anzhiyu.jpg
 description: 我把博客推倒重来了一遍：Hexo 框架 + 安知鱼主题，本地安装、一步步配置、GitHub Pages 部署、giscus 评论，还有一路上踩的坑，全记在这篇里。
 keywords: Hexo,安知鱼,博客,GitHub Pages,giscus
 comments: true
