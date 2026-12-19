@@ -33,3 +33,9 @@ html:not([data-theme=dark]) body,html:not([data-theme=dark]) #web_bg{background:
 
 /* 随便逛逛悬停遮罩调淡：主题默认 #4259efdd(87%) -> 72% */
 #random-banner:hover #random-hover{background:rgba(66,89,239,.72)!important}
+
+/* 文章图片限宽居中圆角：截图不再撑满整栏 */
+#article-container img{max-width:min(680px,100%)!important;width:auto;height:auto;display:block;margin:18px auto;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.10)}
+#article-container table{display:block;overflow-x:auto;white-space:nowrap}
+#article-container blockquote{border-radius:10px}
+@media(max-width:768px){#article-container img{max-width:100%!important;border-radius:10px}}
