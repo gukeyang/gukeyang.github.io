@@ -25,14 +25,7 @@ nav:
         - name: Su的小站
           link: https://gukeyang.github.io/
           icon: /img/icon/32.png
-        - name: GitHub
-          link: https://github.com/gukeyang
-          icon: /img/icon/32.png
-    - title: 项目
-      item:
-        - name: 四神兽对决
-          link: https://gukeyang.github.io/four-beasts-duel/game/
-          icon: /img/icon/32.png
+
 
 # mourn （哀悼日，指定日期网站简单变灰，不包括滚动条）
 # 注意： 仅网站首页变灰，其他页面正常显示
