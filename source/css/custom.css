@@ -39,3 +39,13 @@ html:not([data-theme=dark]) body,html:not([data-theme=dark]) #web_bg{background:
 #article-container table{display:block;overflow-x:auto;white-space:nowrap}
 #article-container blockquote{border-radius:10px}
 @media(max-width:768px){#article-container img{max-width:100%!important;border-radius:10px}}
+
+/* 音乐馆简洁全宽（学 Keaeye）：无顶部图/侧栏，列表加宽、行高加大 */
+body[data-type="music"] #content-inner.layout{max-width:1400px!important;padding:0 24px}
+body[data-type="music"] #page{width:100%!important}
+body[data-type="music"] #anMusic-page meting-js .aplayer .aplayer-list ol>li{font-size:16px;padding:14px 15px}
+body[data-type="music"] #page-header.not-top-img{background:transparent!important;box-shadow:none}
+html body[data-type="music"]{background:rgb(13,13,13)!important}
+body[data-type="music"] #web_bg{display:none!important}
+html:has(body[data-type="music"]){background:rgb(13,13,13)!important}
+body[data-type="music"] #an_music_bg{background-color:rgb(13,13,13)!important}

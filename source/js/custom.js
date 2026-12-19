@@ -1,3 +1,5 @@
+// 音乐馆：尽早设置 body type，深色全宽样式不依赖主题 CDN 脚本
+if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='music';
 (function(){
   function initSkills(){
     document.querySelectorAll('#about-page .author-img img').forEach(function(img){if(img.dataset.lazySrc){img.src=img.dataset.lazySrc;img.removeAttribute('data-lazy-src');}});
