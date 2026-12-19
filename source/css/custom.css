@@ -24,7 +24,7 @@ html:not([data-theme=dark]) body,html:not([data-theme=dark]) #web_bg{background:
 .avatar-img,.author-info__avatar img,#aside-content .card-author img.avatar-img{animation:none!important;transition:none!important}
 .avatar-img:hover,.author-info__avatar img:hover{transform:none!important}
 /* 非首页顶部图：主题未给 not-home-page 头部加背景，白字在白底看不清；用云海日落壁纸+深色遮罩 */
-#page-header.not-home-page{background:linear-gradient(rgba(13,20,36,.62),rgba(13,20,36,.45)),url(/img/wallpaper-cloud-sunset.jpg) center/cover no-repeat!important}
+#page-header.not-home-page{background:linear-gradient(rgba(13,20,36,.62),rgba(13,20,36,.45)),url(/img/wallpaper-cloud-sunset.webp) center/cover no-repeat!important}
 #page-header.not-home-page #site-title{color:#fff!important;text-shadow:0 2px 12px rgba(0,0,0,.55)}
 #page-header.not-home-page #nav .site-page,#page-header.not-home-page #nav #site-name,#page-header.not-home-page #nav .nav-button a{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
 /* 公告第三行保持同一行，避免 Ctrl/F5 被拆开 */

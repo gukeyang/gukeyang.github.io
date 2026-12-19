@@ -104,7 +104,7 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
       root.dataset.suDone='1';
       var authors={};list.forEach(function(p){authors[p.author]=1});
       var shown=12;
-      var fallbacks=['/img/wallpaper-cloud-sunset.jpg','/img/banner.jpg','/img/fanren-bg.jpg','/img/album/gate.jpg','/img/album/chongqing.jpg'];
+      var fallbacks=['/img/wallpaper-cloud-sunset.webp','/img/banner.webp','/img/fanren-bg.jpg','/img/album/gate.jpg','/img/album/chongqing.jpg'];
       function card(p,i){
         var h=hue(p.author||'鱼'),initial=esc((p.author||'鱼').charAt(0));
         var fb=fallbacks[(h+i)%fallbacks.length];
@@ -147,7 +147,7 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
     }).filter(function(f){return f.avatar});
     if(friends.length){
       var pairHtml=function(a,b){
-        var icon=function(f){return '<a class="tags-group-icon no-text-decoration" href="'+esc(f.href)+'" title="'+esc(f.name)+'" target="_blank" rel="noopener"><img class="no-lightbox" title="'+esc(f.name)+'" src="'+esc(f.avatar)+'" alt="'+esc(f.name)+'" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'/img/wallpaper-cloud-sunset.jpg\'"></a>'};
+        var icon=function(f){return '<a class="tags-group-icon no-text-decoration" href="'+esc(f.href)+'" title="'+esc(f.name)+'" target="_blank" rel="noopener"><img class="no-lightbox" title="'+esc(f.name)+'" src="'+esc(f.avatar)+'" alt="'+esc(f.name)+'" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=\'/img/wallpaper-cloud-sunset.webp\'"></a>'};
         return '<div class="tags-group-icon-pair">'+icon(a)+icon(b)+'</div>';
       };
       var half='';

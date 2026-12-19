@@ -33,11 +33,11 @@
         color: "#18a058"
       - desc: 独立产品探索
         color: "#e76f00"
-    img: /img/wallpaper-cloud-sunset.jpg
+    img: /img/wallpaper-cloud-sunset.webp
   statistic:
     link: /archives
     text: 文章隧道
-    cover: /img/wallpaper-cloud-sunset.jpg
+    cover: /img/wallpaper-cloud-sunset.webp
   map:
     title: 我现在住在
     StrengthenTitle: 郑州

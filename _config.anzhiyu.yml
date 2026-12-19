@@ -137,7 +137,7 @@ disable_top_img: false
 index_img: false # "background: url() top / cover no-repeat"
 
 # If the banner of page not setting, it will show the top_img
-default_top_img: /img/wallpaper-cloud-sunset.jpg
+default_top_img: /img/wallpaper-cloud-sunset.webp
 
 cover:
   # display the cover or not (是否显示文章封面)
@@ -149,12 +149,12 @@ cover:
   position: left
   # When cover is not set, the default cover is displayed (当没有设置cover时，默认的封面显示)
   default_cover:
-    - /img/wallpaper-cloud-sunset.jpg
+    - /img/wallpaper-cloud-sunset.webp
 
 # Replace Broken Images (替换无法显示的图片)
 error_img:
   flink: /img/avatar.jpg
-  post_page: /img/wallpaper-cloud-sunset.jpg
+  post_page: /img/wallpaper-cloud-sunset.webp
 
 # A simple 404 page
 error_404:
@@ -1047,7 +1047,7 @@ friends_vue:
   vue_js: /js/fcircle-empty.js # 鱼塘由 custom.js 本地渲染，主题 Vue 需后端会覆盖鱼塘
   apiurl: # 朋友圈后端地址
   top_tips: 使用 轻量友链朋友圈 订阅友链最新文章
-  top_background: /img/wallpaper-cloud-sunset.jpg
+  top_background: /img/wallpaper-cloud-sunset.webp
 
 # 深色模式粒子效果canvas
 universe:
@@ -1218,10 +1218,10 @@ dynamicEffect:
 inject:
   head:
     # 自定义css
-    - <link rel="stylesheet" href="/css/custom.css?v=20261219m">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261219n">
 
   bottom:
-    - <script src="/js/custom.js?v=20261219k"></script>
+    - <script src="/js/custom.js?v=20261219n"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 

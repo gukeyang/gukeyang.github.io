@@ -4,8 +4,8 @@ date: 2026-12-19 14:55:00
 updated: 2026-12-19 15:20:00
 categories: 建站
 tags: [建站, Hexo, Hugo, Astro, 博客]
-cover: /img/cover/site-styles-landscape.jpg
-top_img: /img/cover/site-styles-landscape.jpg
+cover: /img/cover/site-styles-landscape.webp
+top_img: /img/cover/site-styles-landscape.webp
 description: 搭完自己的博客后，我把现在比较火的建站搭配尽量全地调研了一遍，共 44 种：Hexo 十几个主题、Hugo、Astro、Jekyll、WordPress、Typecho、Ghost、Halo、NotionNext、Docusaurus、MkDocs、Quartz、Zola、Valaxy、Nextra 等。每种都附截图、演示页和官网链接，最后按人群给选型建议。
 keywords: 建站,博客,Hexo,Butterfly,安知鱼,Stellar,Redefine,Hugo,Astro,WordPress,Typecho,Ghost,NotionNext,Docusaurus,Quartz
 comments: true
