@@ -23,3 +23,7 @@ html:not([data-theme=dark]) body,html:not([data-theme=dark]) #web_bg{background:
 /* 头像不转动 */
 .avatar-img,.author-info__avatar img,#aside-content .card-author img.avatar-img{animation:none!important;transition:none!important}
 .avatar-img:hover,.author-info__avatar img:hover{transform:none!important}
+/* 非首页顶部图：主题未给 not-home-page 头部加背景，白字在白底看不清；用本地 banner+深色遮罩 */
+#page-header.not-home-page{background:linear-gradient(rgba(13,20,36,.62),rgba(13,20,36,.45)),url(/img/banner.jpg) center/cover no-repeat!important}
+#page-header.not-home-page #site-title{color:#fff!important;text-shadow:0 2px 12px rgba(0,0,0,.55)}
+#page-header.not-home-page #nav .site-page,#page-header.not-home-page #nav #site-name,#page-header.not-home-page #nav .nav-button a{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
