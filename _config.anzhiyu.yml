@@ -708,7 +708,7 @@ font:
 # Font settings for the site title and site subtitle
 # 左上角网站名字 主页居中网站名字
 blog_title_font:
-  font_link: https://npm.onmicrosoft.cn/lxgw-wenkai-webfont@1.7.0/style.css
+  font_link: https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css
   font-family: "'LXGW WenKai', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
 
 # The setting of divider icon (水平分隔线图标设置)
@@ -1218,10 +1218,10 @@ dynamicEffect:
 inject:
   head:
     # 自定义css
-    - <link rel="stylesheet" href="/css/custom.css?v=20261219n">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261219o">
 
   bottom:
-    - <script src="/js/custom.js?v=20261219n"></script>
+    - <script src="/js/custom.js?v=20261219o"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 
@@ -1236,7 +1236,7 @@ CDN:
 
   # The CDN provider of third party scripts (第三方 js 的 cdn 配置)
   # option: elemecdn/jsdelivr/unpkg/cdnjs/onmicrosoft/cbd/anheyu/custom
-  third_party_provider: onmicrosoft
+  third_party_provider: jsdelivr
 
   # Add version number to CDN, true or false
   version: true
@@ -1261,7 +1261,7 @@ CDN:
     # instantsearch:
     # docsearch_js:
     # docsearch_css:
-    # pjax:
+    pjax: /js/vendor/pjax.min.js
     # blueimp_md5:
     # valine:
     # twikoo:
@@ -1276,15 +1276,15 @@ CDN:
     # canvas_ribbon:
     # canvas_fluttering_ribbon:
     # canvas_nest:
-    # lazyload:
+    lazyload: /js/vendor/lazyload.iife.min.js
     # instantpage:
     # typed:
     # pangu:
-    # fancybox_css:
-    # fancybox:
+    fancybox_css: /css/vendor/fancybox.css
+    fancybox: /js/vendor/fancybox.umd.js
     # medium_zoom:
-    # snackbar_css:
-    # snackbar:
+    snackbar_css: /css/vendor/snackbar.min.css
+    snackbar: /js/vendor/snackbar.min.js
     # activate_power_mode:
     # fireworks:
     # click_heart:

@@ -230,3 +230,23 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
   document.addEventListener('DOMContentLoaded',init);
   document.addEventListener('pjax:complete',init);
 })();
+
+// 兜底：外部脚本失败时也不让封面空白/PAGE_NAME残留
+(function(){
+  function fix(){
+    var pn=document.getElementById('page-name');
+    if(pn&&pn.textContent.trim()==='PAGE_NAME'){
+      pn.textContent=document.title.split(' | ')[0].split(' - ')[0]||'Su的小站';
+    }
+    // 主题懒加载没启动时，强制把封面等图片的真实地址填上
+    if(!window.lazyLoadInstance){
+      document.querySelectorAll('img[data-lazy-src]').forEach(function(img){
+        img.src=img.getAttribute('data-lazy-src');
+        img.removeAttribute('data-lazy-src');
+      });
+    }
+  }
+  document.addEventListener('DOMContentLoaded',function(){setTimeout(fix,800);});
+  document.addEventListener('pjax:complete',function(){setTimeout(fix,300);});
+  if(document.readyState!=='loading')setTimeout(fix,800);
+})();
