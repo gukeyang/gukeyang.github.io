@@ -216,3 +216,6 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
 /* 左上九宫格菜单只留Su的小站（主题默认项目组由配置合并带入，隐藏） */
 .back-menu-list-group:not(:first-child){display:none!important}
 .back-menu-list-group:first-child .back-menu-item:not(:first-child){display:none!important}
+/* 追番星星图本地化（插件写死jsdelivr，覆盖为本地） */
+.bangumi-starstop{background-image:url(/img/rate_star_2x.png)!important}
+.bangumi-starlight{background-image:url(/img/rate_star_2x.png)!important}

@@ -708,7 +708,7 @@ font:
 # Font settings for the site title and site subtitle
 # 左上角网站名字 主页居中网站名字
 blog_title_font:
-  font_link: https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css
+  font_link: https://npm.onmicrosoft.cn/lxgw-wenkai-webfont@1.7.0/style.css
   font-family: "'LXGW WenKai', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
 
 # The setting of divider icon (水平分隔线图标设置)
@@ -1218,8 +1218,7 @@ dynamicEffect:
 inject:
   head:
     # 自定义css
-    - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
-    - <link rel="stylesheet" href="/css/custom.css?v=20261219l">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261219m">
 
   bottom:
     - <script src="/js/custom.js?v=20261219k"></script>
@@ -1233,11 +1232,11 @@ CDN:
   # The CDN provider of internal scripts (主题内部 js 的 cdn 配置)
   # option: local/elemecdn/jsdelivr/unpkg/cdnjs/onmicrosoft/cbd/anheyu/custom
   # Dev version can only choose. ( dev版的主题只能设置为 local )
-  internal_provider: jsdelivr
+  internal_provider: local
 
   # The CDN provider of third party scripts (第三方 js 的 cdn 配置)
   # option: elemecdn/jsdelivr/unpkg/cdnjs/onmicrosoft/cbd/anheyu/custom
-  third_party_provider: jsdelivr
+  third_party_provider: onmicrosoft
 
   # Add version number to CDN, true or false
   version: true
