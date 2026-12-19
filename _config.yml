@@ -142,3 +142,27 @@ bangumi:
   lazyload: false
   extra_options:
     top_img: false
+    comments: true
+
+# 留言板：安知鱼原版信笺样式（hexo-butterfly-envelope），图片本地化防外链失效
+envelope_comment:
+  enable: true
+  custom_pic:
+    cover: /img/envelope/violet.jpg
+    line: /img/envelope/line.png
+    beforeimg: /img/envelope/before.png
+    afterimg: /img/envelope/after.png
+  message:
+    - 有什么想问的？
+    - 有什么想说的？
+    - 想交换友链的话，附上站名、链接、头像和描述哦~
+    - 经常笑一笑，生活没烦恼
+  bottom: Su的小站 · 欢迎留言
+  front_matter:
+    title: 留言板
+    comments: true
+    top_img: false
+    type: envelope
+    aside: false
+    keywords: 留言板
+    description: 欢迎留言和交换友链

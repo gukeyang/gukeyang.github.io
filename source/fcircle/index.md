@@ -7,5 +7,5 @@ description: 友链最新文章订阅
 updated: 2026-12-19 14:16:00
 top_img: false
 aside: false
-comments: true
+comments: false
 ---

@@ -172,8 +172,8 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
     boxes.forEach(function(b){b.addEventListener('change',function(){
       var ok=[].every.call(boxes,function(x){return x.checked});
       hint.classList.toggle('ready',ok);
-      hint.innerHTML=ok?'都符合啦，在下方评论区留言申请即可，添加后会自动订阅到友链朋友圈 🎉':'勾选上方的四个复选框即可申请友链 OvO';
-      if(ok){var c=document.getElementById('post-comment');if(c)setTimeout(function(){c.scrollIntoView({behavior:'smooth'})},600)}
+      hint.innerHTML=ok?'都符合啦，去<a href="/comments/">留言板</a>留言申请即可，添加后会自动订阅到友链朋友圈 🎉':'勾选上方的四个复选框即可申请友链 OvO';
+      
     })});
   }
   function commentHint(){
