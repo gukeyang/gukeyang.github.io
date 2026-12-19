@@ -8,6 +8,6 @@ top_img: false
 comments: true
 ---
 
-欢迎留言。用 GitHub 账号登录就能在下方评论，交换友链也直接留言即可（附上站名、链接、头像、描述）。
+欢迎留言。无需登录，填昵称就能在下方评论，交换友链也直接留言即可（附上站名、链接、头像、描述）。
 
 也可以去 [GitHub](https://github.com/gukeyang) 找我。

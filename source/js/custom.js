@@ -180,7 +180,7 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
     var head=document.querySelector('#post-comment .comment-head');
     if(!head||document.querySelector('.su-comment-hint'))return;
     var d=document.createElement('div');d.className='su-comment-hint';
-    d.innerHTML='用 GitHub 账号登录即可评论；点评论区右上角的 😊 表情可添加反应；输入框支持 Markdown，表情可直接打代码，如 <code>:smile:</code> <code>:heart:</code> <code>:tada:</code>，预览里会变成表情。';
+    d.innerHTML='无需登录，填昵称即可评论；昵称填 QQ 号会自动补全昵称和邮箱，邮箱填 QQ 邮箱会显示 QQ 头像；点输入框下方表情图标可选表情。';
     head.after(d);
   }
   function init(){commentHint();wall();checks();fish();if(document.getElementById('random-post')&&!document.getElementById('random-post').textContent.trim())fetchRandomPost()}
