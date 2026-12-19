@@ -123,3 +123,12 @@ html[data-theme="dark"] body[data-type="fcircle"] #web_bg{background:#000!import
 .su-fish-more{display:block;margin:1.2rem auto .4rem;padding:.65rem 2.2rem;border:var(--style-border);border-radius:999px;background:var(--anzhiyu-card-bg);color:var(--anzhiyu-fontcolor);font-weight:700;cursor:pointer;transition:all .3s}
 
 .su-fish-card{border-bottom:none!important}
+
+/* 鱼塘网格修复：去掉入场动画（避免卡片卡在透明造成空缺），强制对齐不溢出 */
+.su-fish-grid{grid-auto-flow:row dense!important;align-items:stretch!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+.su-fish-card{animation:none!important;opacity:1!important;visibility:visible!important;min-width:0!important;width:100%!important;box-sizing:border-box!important;margin:0!important}
+.su-fish-card:hover{transform:translateY(-4px)}
+.su-fish-meta{min-width:0}
+.su-fish-pill{min-width:0}
+.su-fish-pill>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#hexo-circle-of-friends-root{width:100%;max-width:100%;overflow-x:hidden}
