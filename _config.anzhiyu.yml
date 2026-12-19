@@ -73,7 +73,7 @@ social:
 author_status:
   enable: true
   # 可以是任何图片，建议放表情包或者emoji图片，效果都很好，[表情包速查](https://emotion.xiaokang.me/)
-  statusImg: "/img/avatar.jpg"
+  statusImg: "/img/status-emoji.png"
   skills:
     - ☕ Java后端开发
     - 🎬 AI短剧创作
@@ -138,7 +138,7 @@ favicon: /img/icon/32.png
 # Avatar (头像)
 avatar:
   img: /img/avatar.jpg
-  effect: true
+  effect: false
 
 # Disable all banner image
 disable_top_img: false
@@ -649,7 +649,7 @@ rightside-bottom: 100px
 # canvas_ribbon (静止彩带背景)
 # See: https://github.com/hustcc/ribbon.js
 canvas_ribbon:
-  enable: true
+  enable: false
   size: 150
   alpha: 0.6
   zIndex: -1

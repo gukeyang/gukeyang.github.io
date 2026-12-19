@@ -20,3 +20,6 @@
 /* 关于页：大圆头像+漂浮标签气泡 */
 /* 第3步关于页：纯白底 */
 html:not([data-theme=dark]) body,html:not([data-theme=dark]) #web_bg{background:#ffffff!important}
+/* 头像不转动 */
+.avatar-img,.author-info__avatar img,#aside-content .card-author img.avatar-img{animation:none!important;transition:none!important}
+.avatar-img:hover,.author-info__avatar img:hover{transform:none!important}
