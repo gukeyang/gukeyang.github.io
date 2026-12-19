@@ -215,7 +215,8 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
       if(!document.body.contains(box)||box.dataset.suSwiper)return;
       box.dataset.suSwiper='1';
       var swiper=new Swiper(box,{
-        passiveListeners:true,spaceBetween:30,effect:'fade',loop:true,
+        passiveListeners:true,spaceBetween:30,effect:'fade',speed:600,
+        fadeEffect:{crossFade:true},loop:true,
         autoplay:{disableOnInteraction:true,delay:3000},
         mousewheel:{passive:true},
         pagination:{el:'.blog-slider__pagination',clickable:true}
