@@ -4,8 +4,8 @@ date: 2026-12-19 21:35:00
 updated: 2026-12-19 22:09:00
 categories: 娱乐
 tags: [播放器, Infuse, VidHub, 网易爆米花, 网盘, 光鸭云盘, Apple TV]
-cover: /img/cover/media-players.webp
-top_img: /img/cover/media-players.webp
+cover: /img/cover/media-players-cinema.webp
+top_img: /img/cover/media-players-cinema.webp
 description: 热门影视播放器横向测评：Infuse、VidHub、网易爆米花、SenPlayer、Filebar，再加上 Plex / Emby / Jellyfin。从订阅价格、网盘支持、限速真相、画质音质、刮削字幕到三年总成本，全方位算一遍，最后按人群给结论。
 keywords: Infuse,VidHub,网易爆米花,SenPlayer,Filebar,播放器测评,网盘播放,光鸭云盘,Apple TV,限速
 comments: true
