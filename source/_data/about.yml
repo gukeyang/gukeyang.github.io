@@ -99,9 +99,8 @@
     music_title: 邓紫棋
     music_bg: /img/about/gem-cover.webp
     music_link: /music/
-  # 赞赏名单（占位版）：有真实赞赏后，把「虚位以待」这条换成真实的 name/amount/datatime，
-  # 之后每多一位就往下加一条；custom.js 会在占位时隐藏金额/日期/人数，换成真实数据后自动恢复显示
+  # 赞赏名单：每多一位就往下加一条 name/amount/datatime
   reward_list:
-    - name: 虚位以待
-      amount: 0
+    - name: 热心朋友
+      amount: 10
       datatime: 2026-12-19
