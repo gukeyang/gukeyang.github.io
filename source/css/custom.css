@@ -207,13 +207,15 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
    图片继续交叉淡入，文字错开时序：旧文字先快速淡出，新文字等旧的消失后再淡入。 */
 #swiper_container.su-swiper-ready .blog-slider__item .blog-slider__content{opacity:0;transition:opacity .16s ease}
 #swiper_container.su-swiper-ready .blog-slider__item.swiper-slide-active .blog-slider__content{opacity:1;transition:opacity .28s ease .24s}
-/* 3) 轮播下推荐卡：横排，左封面完整显示、右标题居中，不再压扁裁字 */
-#topPostGroup .top-group-list-item{flex-direction:row!important;align-items:stretch!important;overflow:hidden;border-radius:12px}
+/* 3) 轮播下推荐卡：横排，左封面铺满卡片高度、右标题居中。
+   封面是1200x630横图、封面区约170x130更接近方形，用contain会在上下留白边
+   （深色模式下浅色底尤其扎眼），改cover铺满、只裁左右两侧。 */
+#topPostGroup .top-group-list-item{flex-direction:row!important;align-items:stretch!important;overflow:hidden;border-radius:12px;background:var(--anzhiyu-card-bg)}
 #topPostGroup .post_cover{flex:0 0 50%;width:auto!important;min-width:0}
-#topPostGroup .post_cover a{height:100%!important;overflow:hidden;background:linear-gradient(135deg,#eef4ff,#e2ecff)}
-#topPostGroup .post_cover img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;transition:transform .45s ease}
+#topPostGroup .post_cover a{display:block;height:100%!important;overflow:hidden;background:var(--anzhiyu-secondbg,var(--anzhiyu-card-bg))}
+#topPostGroup .post_cover img{display:block;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;border-radius:0;transition:transform .45s ease}
 #topPostGroup .top-group-list-item:hover .post_cover img{transform:scale(1.035)}
-#topPostGroup .top-group-info{flex:1;min-width:0;display:flex;align-items:center;padding:.7rem .85rem!important}
+#topPostGroup .top-group-info{flex:1;min-width:0;display:flex;align-items:center;padding:.7rem .85rem!important;background:var(--anzhiyu-card-bg);color:var(--anzhiyu-fontcolor)}
 #topPostGroup .top-group-info .article-title{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.92rem!important;line-height:1.55!important;font-weight:700}
 @media(max-width:768px){
   .blog-slider__img{flex:none;width:calc(100% - 24px)!important;margin:12px}
