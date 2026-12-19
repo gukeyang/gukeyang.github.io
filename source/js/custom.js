@@ -274,3 +274,23 @@ if(window.location.pathname.startsWith('/fcircle/'))document.body.dataset.type='
   document.addEventListener('pjax:complete',fixRewardPlaceholder);
   if(document.readyState!=='loading')fixRewardPlaceholder();
 })();
+
+// 页脚友链兜底：主题随机脚本没跑时固定显示全部友链（含安知鱼/Hexo），不留空列
+(function(){
+  var FRIENDS=[
+    ['Mo的记事簿','https://blog.xiowo.net/'],
+    ['Keaeye','https://blog.keaeye.fun/'],
+    ['安知鱼','https://blog.anheyu.com/'],
+    ['Hexo','https://hexo.io/']
+  ];
+  function fill(){
+    var box=document.getElementById('friend-links-in-footer');
+    if(!box||box.children.length)return;
+    box.innerHTML=FRIENDS.map(function(f){
+      return '<a class="footer-item" href="'+f[1]+'" target="_blank" rel="noopener nofollow">'+f[0]+'</a>';
+    }).join('')+'<a class="footer-item" href="/link/">更多</a>';
+  }
+  document.addEventListener('DOMContentLoaded',function(){setTimeout(fill,1200);});
+  document.addEventListener('pjax:complete',function(){setTimeout(fill,1200);});
+  if(document.readyState!=='loading')setTimeout(fill,1200);
+})();

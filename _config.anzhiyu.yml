@@ -444,26 +444,22 @@ footer:
     enable: true
     centerImg: /img/avatar.jpg
     left:
-      # - title: email
-      #   icon: anzhiyu-icon-envelope
-      # - title: 微博
-      #   icon: anzhiyu-icon-weibo
-      # - title: facebook
-      #   link: https://www.facebook.com/profile.php?id=100092208016287&sk=about
-      #   icon: anzhiyu-icon-facebook1
       - title: Github
         link: https://github.com/gukeyang
         icon: anzhiyu-icon-github
-    right:
       - title: Bilibili
         link: https://space.bilibili.com/1542898061
         icon: anzhiyu-icon-bilibili
-      # - title: 抖音
-      #   link: https://v.douyin.com/DwCpMEy/
-      #   icon: anzhiyu-icon-tiktok
+    right:
+      - title: email
+        link: mailto:yma277872@gmail.com
+        icon: anzhiyu-icon-envelope
+      - title: RSS
+        link: /atom.xml
+        icon: anzhiyu-icon-rss
   list:
     enable: true
-    randomFriends: 3
+    randomFriends: 4
     project:
       - title: 主题
         links:
@@ -1218,10 +1214,10 @@ dynamicEffect:
 inject:
   head:
     # 自定义css
-    - <link rel="stylesheet" href="/css/custom.css?v=20261219w">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261219x">
 
   bottom:
-    - <script src="/js/custom.js?v=20261219w"></script>
+    - <script src="/js/custom.js?v=20261219x"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 

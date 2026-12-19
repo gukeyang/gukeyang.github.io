@@ -257,3 +257,12 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
   border-style: dashed;
   opacity: .75;
 }
+
+/* 页脚：四列标题统一深色加粗（主题默认灰色 600，与链接颜色不一致） */
+#anzhiyu-footer .footer-title{color:var(--anzhiyu-fontcolor)!important;font-weight:800!important;font-size:1.05rem;letter-spacing:.02em}
+#anzhiyu-footer .footer-title-group .random-friends-btn i{color:var(--anzhiyu-fontcolor)!important;opacity:.75}
+/* 页脚头像行：GitHub/Bilibili | 头像 | 邮箱/RSS，等距居中（参考图布局） */
+#footer_deal{display:flex;align-items:center;justify-content:center;gap:2.2rem}
+#footer_deal .deal_link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0!important}
+#footer_deal .footer_mini_logo{margin:0!important}
+@media(max-width:768px){#footer_deal{gap:1.1rem}#footer_deal .deal_link{width:40px;height:40px}}
