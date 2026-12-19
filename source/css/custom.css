@@ -230,3 +230,4 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
 #about-page .author-content-item{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
 @media(hover:hover){#about-page .author-content-item:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(30,45,90,.14)}}
 @media(prefers-reduced-motion:reduce){#about-page .author-content-item{transition:none}#about-page .author-content-item:hover{transform:none}}
+@media(max-width:768px){#about-page .selfInfo div{min-width:0;margin-right:.5rem}#about-page .selfInfo .selfInfo-content{font-size:21px;white-space:nowrap}}

@@ -11,7 +11,7 @@
       - 💪 折腾劲 MAX
       - 🏃 脚踏实地行动派
       - 🧱 话不多人不狠
-      - 🎮 王者荣耀 · 星露谷
+      - 🎮 王者荣耀
   name: Su
   description: 是 Java后端开发者、打工人、独立开发者探索者
   aboutsiteTips:
@@ -33,7 +33,7 @@
         color: "#18a058"
       - desc: 独立产品探索
         color: "#e76f00"
-    img: /img/wallpaper-cloud-sunset.webp
+    img: /img/about/career-anime.webp
   statistic:
     link: /archives
     text: 文章隧道
@@ -41,8 +41,8 @@
   map:
     title: 我现在住在
     StrengthenTitle: 郑州
-    background: /img/zhengzhou-map.jpg
-    backgroundDark: /img/zhengzhou-map.jpg
+    background: /img/about/zhengzhou-map.webp
+    backgroundDark: /img/about/zhengzhou-map.webp
   selfInfo:
     selfInfoTips1: 生于
     selfInfoContentYear: 2002
@@ -54,7 +54,7 @@
     author_name: 提倡者
     personality_type: INFJ
     personality_type_color: "#2f9e6e"
-    photo_url: /img/wallpaper-cloud-sunset.webp
+    photo_url: /img/about/personality-anime.webp
     personality_img: /img/infj.png
     name_url: https://www.16personalities.com/ch/infj-人格
   maxim:
@@ -67,9 +67,9 @@
     buff_bottom: 折腾劲 MAX
   game:
     game_tips: 爱好游戏
-    game_title: 王者荣耀 · 星露谷
-    game_uid: "峡谷上分 / 鹈鹕镇种田"
-    game_bg: /img/cover/stardew.jpg
+    game_title: 王者荣耀
+    game_uid: "峡谷上分"
+    game_bg: /img/about/wangzhe.webp
   comic:
     comic_tips: 追番
     comic_title: 最近在追
@@ -92,10 +92,10 @@
   like:
     like_tips: 最喜欢的番
     like_title: 凡人修仙传
-    like_bg: /img/fanren-bg.jpg
+    like_bg: /img/about/fanren-wallpaper.webp
     like_bottom: 韩立修仙，稳扎稳打
   music:
     music_tips: 音乐偏好
     music_title: 邓紫棋
-    music_bg: /img/music-gem.jpg
+    music_bg: /img/about/gem-cover.webp
     music_link: /music/
