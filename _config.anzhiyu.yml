@@ -168,7 +168,7 @@ error_img:
 error_404:
   enable: true
   subtitle: "请尝试站内搜索寻找文章"
-  background: /img/banner.jpg
+  background: /img/404-misaka.jpg
 
 post_meta:
   page: # Home Page
