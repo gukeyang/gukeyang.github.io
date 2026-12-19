@@ -236,7 +236,16 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
 @media(prefers-reduced-motion:reduce){#about-page .author-content-item{transition:none}#about-page .author-content-item:hover{transform:none}}
 @media(max-width:768px){#about-page .selfInfo div{min-width:0;margin-right:.5rem}#about-page .selfInfo .selfInfo-content{font-size:21px;white-space:nowrap}}
 
-/* 留言板信笺（envelope）：抵消文章图片限宽规则，避免信封图错位 */
-#maincontent img{max-width:none!important;margin:0!important;border-radius:0;box-shadow:none}
+/* 留言板信笺（envelope）：静态稳定版，信笺完整露出，不悬停跳位 */
+#maincontent img{max-width:none!important;margin:0!important;border-radius:0;box-shadow:none;pointer-events:none!important}
 #maincontent .headerimg,#maincontent .bottomimg{width:100%!important}
+@media(min-width:601px){
+#maincontent{width:min(560px,100%)!important;margin:0 auto!important}
+#form-wrap{position:relative;height:auto!important;top:0!important;overflow:visible!important;transition:none!important;margin-top:118px}
+#form-wrap:hover{height:auto!important;top:0!important}
+#beforeimg{position:absolute!important;left:50%!important;top:-118px!important;bottom:auto!important;transform:translateX(-50%);width:100%!important;height:152px!important;object-fit:cover;object-position:top;z-index:0!important;pointer-events:none!important}
+#envelope{position:relative;z-index:1;width:100%!important;margin:0 auto!important;padding:0 0 118px!important;transition:none!important}
+.formmain{position:relative;z-index:1;width:88%!important;margin:0 auto!important;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 10px 34px rgba(30,45,90,.20)!important}
+#afterimg{position:absolute!important;left:50%!important;bottom:0!important;transform:translateX(-50%);width:100%!important;height:auto!important;z-index:2!important;pointer-events:none!important}
+}
 @media(max-width:600px){#maincontent{width:100%!important}#envelope{width:100%!important;padding-top:0!important}.formmain{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.12)}}
