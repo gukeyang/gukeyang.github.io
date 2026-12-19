@@ -72,3 +72,23 @@ if(window.location.pathname.startsWith('/music/'))document.body.dataset.type='mu
   document.addEventListener('pjax:complete',rename);
   document.addEventListener('DOMContentLoaded',rename);
 })();
+// 朋友圈鱼塘：本地 friends.json 渲染（无后端）
+(function(){
+  function render(){
+    var root=document.getElementById('hexo-circle-of-friends-root');
+    var rand=document.getElementById('random-post');
+    if(!root&&!rand)return;
+    fetch('/json/friends.json').then(function(r){return r.json()}).then(function(list){
+      if(rand&&list.length){
+        var p=list[Math.floor(Math.random()*list.length)];
+        rand.innerHTML='<div style="padding:.8rem 1rem;background:var(--anzhiyu-card-bg,#fff);border-radius:12px">挖掘时找到了来自友链 <b>'+p.author+'</b> 的文章：<a href="'+p.link+'" target="_blank">'+p.title+'</a></div>';
+      }
+      if(root){
+        var h='<h2 style="margin:.8rem 0">🐟 鱼塘</h2><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px">';
+        list.forEach(function(p){h+='<a href="'+p.link+'" target="_blank" style="display:block;padding:1rem;border-radius:14px;background:var(--anzhiyu-card-bg,#fff);box-shadow:0 2px 10px rgba(0,0,0,.06);color:inherit;text-decoration:none"><div style="font-weight:700;line-height:1.5">'+p.title+'</div><div style="opacity:.65;font-size:.85em;margin-top:.5rem">'+p.author+' · '+p.date+'</div></a>'});
+        root.innerHTML=h+'</div>';
+      }
+    }).catch(function(){});
+  }
+  render(); document.addEventListener('pjax:complete',render);
+})();

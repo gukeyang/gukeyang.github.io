@@ -4,12 +4,32 @@ date: 2026-12-19 01:30:00
 type: link
 keywords: 友人帐,友链
 description: 欢迎交换友链
-updated: 2026-12-19 11:20:00
 top_img: false
 comments: true
 ---
 
-欢迎交换友链，在 GitHub 仓库提 Issue 告诉我你的站名、链接和简介即可。
+## 友情链接申请
 
-- [安知鱼](https://blog.anheyu.com/) — 本站主题作者
-- [Hexo](https://hexo.io/) — 博客框架
+**咱的友情链接原则**
+
+- 会经常通过朋友圈回访你的站点，更新的文章都会看
+- 信息有改动会主动更改，链接变动最好主动通知
+- 失联或单方面移除的，会直接移除友链
+
+申请前请先添加本站友链，网站能正常访问、内容合法、首屏加载别太慢。勾选符合后在评论区留言申请即可，添加友链会自动订阅到友链朋友圈。
+
+## 我的友链
+
+```yaml
+- name: Su的小站
+  link: https://gukeyang.github.io/
+  avatar: https://gukeyang.github.io/img/avatar.jpg
+  descr: 经常笑一笑，生活没烦恼
+```
+
+| 名称 | 数值 |
+| --- | --- |
+| 站点名称 | Su的小站 |
+| 站点链接 | https://gukeyang.github.io/ |
+| 站长头像 | https://gukeyang.github.io/img/avatar.jpg |
+| 站点描述 | 经常笑一笑，生活没烦恼 |

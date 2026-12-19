@@ -1,6 +1,15 @@
 - class_name: 友情链接
-  class_desc: 欢迎交换友链
+  class_desc: 与博主一起无限进步，欢迎交换友链
+  flink_style: anzhiyu
   link_list:
+    - name: Mo的记事簿
+      link: https://blog.xiowo.net/
+      avatar: https://blog.xiowo.net/img/avatar.png
+      descr: 万年鸽王，哈哈OvO
+    - name: Keaeye
+      link: https://blog.keaeye.fun/
+      avatar: https://blog.keaeye.fun/favicon.ico
+      descr: 恺烨的博客
     - name: 安知鱼
       link: https://blog.anheyu.com/
       avatar: https://blog.anheyu.com/img/avatar.jpg
