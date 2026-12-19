@@ -5,7 +5,7 @@ type: link
 keywords: 友人帐,友链
 description: 欢迎交换友链
 updated: 2026-12-19 11:20:00
-top_img: /img/banner.jpg
+top_img: /img/wallpaper-cloud-sunset.jpg
 comments: true
 ---
 

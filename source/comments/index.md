@@ -4,7 +4,7 @@ date: 2026-12-19 11:05:00
 keywords: 留言板
 description: 欢迎留言和交换友链
 updated: 2026-12-19 11:20:00
-top_img: /img/banner.jpg
+top_img: /img/wallpaper-cloud-sunset.jpg
 comments: true
 ---
 
