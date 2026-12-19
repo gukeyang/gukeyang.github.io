@@ -67,7 +67,6 @@ copy:
 social:
   Github: https://github.com/gukeyang || anzhiyu-icon-github
   Bilibili: https://space.bilibili.com/1542898061 || anzhiyu-icon-bilibili
-  RSS: /atom.xml || anzhiyu-icon-circle-dot
 
 # 作者卡片 状态
 author_status:
@@ -461,22 +460,16 @@ footer:
       # - title: facebook
       #   link: https://www.facebook.com/profile.php?id=100092208016287&sk=about
       #   icon: anzhiyu-icon-facebook1
-      - title: RSS
-        link: /atom.xml
-        icon: anzhiyu-icon-circle-dot
-    right:
       - title: Github
         link: https://github.com/gukeyang
         icon: anzhiyu-icon-github
+    right:
       - title: Bilibili
         link: https://space.bilibili.com/1542898061
         icon: anzhiyu-icon-bilibili
       # - title: 抖音
       #   link: https://v.douyin.com/DwCpMEy/
       #   icon: anzhiyu-icon-tiktok
-      - title: CC
-        link: /copyright/
-        icon: anzhiyu-icon-copyright-line
   list:
     enable: true
     randomFriends: 3
