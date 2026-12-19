@@ -1227,9 +1227,11 @@ inject:
     # 自定义css
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
     - <link rel="stylesheet" href="/css/custom.css">
+    - <link rel="stylesheet" href="/css/music-hall.css">
 
   bottom:
     - <script src="/js/custom.js"></script>
+    - <script src="/js/music-hall.js"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 
