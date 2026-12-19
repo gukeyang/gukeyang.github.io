@@ -7,7 +7,7 @@ menu:
   我的:
     即刻说说: /essay/ || anzhiyu-icon-lightbulb
     音乐馆: /music/ || anzhiyu-icon-music
-    追番: /bangumi/ || anzhiyu-icon-bilibili
+    追番: /bangumis/ || anzhiyu-icon-bilibili
   友链:
     友人帐: /link/ || anzhiyu-icon-link
     留言板: /comments/ || anzhiyu-icon-envelope
@@ -1227,11 +1227,9 @@ inject:
     # 自定义css
     - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
     - <link rel="stylesheet" href="/css/custom.css">
-    - <link rel="stylesheet" href="/css/music-hall.css">
 
   bottom:
     - <script src="/js/custom.js"></script>
-    - <script src="/js/music-hall.js"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 
