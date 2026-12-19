@@ -308,7 +308,7 @@ addtoany:
 comments:
   # Up to two comments system, the first will be shown as default
   # Choose: Valine/Waline/Twikoo/Artalk
-  use: # Twikoo/Waline
+  use: Giscus
   text: true # Display the comment name next to the button
   # lazyload: The comment system will be load when comment element enters the browser's viewport.
   # If you set it to true, the comment count will be invalid
@@ -368,17 +368,17 @@ artalk:
 # giscus
 # https://giscus.app/
 giscus:
-  repo: gukeyang/gukeyang.github.io # 需Su开启Discussions并填repo_id/category_id后，在comments.use填Giscus
-  repo_id: # GitHub repository id
-  category_id: # GitHub repository category id
+  repo: gukeyang/gukeyang.github.io
+  repo_id: R_kgDOWYwdnA
+  category_id: DIC_kwDOWYwdnM4DN1I6
   theme:
     light: light
     dark: dark
   option: # options
     data-lang: zh-CN
-    data-mapping:
-    data-category:
-    data-input-position:
+    data-mapping: pathname
+    data-category: Announcements
+    data-input-position: bottom
 
 # Chat Services
 # --------------------------------------
