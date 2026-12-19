@@ -1218,10 +1218,10 @@ dynamicEffect:
 inject:
   head:
     # 自定义css
-    - <link rel="stylesheet" href="/css/custom.css?v=20261219o">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261219p">
 
   bottom:
-    - <script src="/js/custom.js?v=20261219o"></script>
+    - <script src="/js/custom.js?v=20261219p"></script>
     # 自定义js
     # - <script src="/js/xxx"></script>
 
@@ -1232,7 +1232,7 @@ CDN:
   # The CDN provider of internal scripts (主题内部 js 的 cdn 配置)
   # option: local/elemecdn/jsdelivr/unpkg/cdnjs/onmicrosoft/cbd/anheyu/custom
   # Dev version can only choose. ( dev版的主题只能设置为 local )
-  internal_provider: local
+  internal_provider: jsdelivr
 
   # The CDN provider of third party scripts (第三方 js 的 cdn 配置)
   # option: elemecdn/jsdelivr/unpkg/cdnjs/onmicrosoft/cbd/anheyu/custom
