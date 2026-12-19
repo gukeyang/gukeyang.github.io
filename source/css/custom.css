@@ -236,17 +236,19 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
 @media(prefers-reduced-motion:reduce){#about-page .author-content-item{transition:none}#about-page .author-content-item:hover{transform:none}}
 @media(max-width:768px){#about-page .selfInfo div{min-width:0;margin-right:.5rem}#about-page .selfInfo .selfInfo-content{font-size:21px;white-space:nowrap}}
 
-/* 留言板信笺（envelope）：静态稳定版，信笺完整露出，不悬停跳位 */
+/* 留言板信笺（envelope）：原版悬停展开动画，几何锁死防错位
+   闭合 447px 只露信笺头，悬停 1s 内展开到 1050px 并上移 200px，信笺从信封里抽出；
+   信封前后图与信笺同宽居中（530/500/475），展开后信笺底边正好落在信封口内 */
 #maincontent img{max-width:none!important;margin:0!important;border-radius:0;box-shadow:none;pointer-events:none!important}
 #maincontent .headerimg,#maincontent .bottomimg{width:100%!important}
 @media(min-width:601px){
-#maincontent{width:min(560px,100%)!important;margin:0 auto!important}
-#form-wrap{position:relative;height:auto!important;top:0!important;overflow:visible!important;transition:none!important;margin-top:118px}
-#form-wrap:hover{height:auto!important;top:0!important}
-#beforeimg{position:absolute!important;left:50%!important;top:-118px!important;bottom:auto!important;transform:translateX(-50%);width:100%!important;height:152px!important;object-fit:cover;object-position:top;z-index:0!important;pointer-events:none!important}
-#envelope{position:relative;z-index:1;width:100%!important;margin:0 auto!important;padding:0 0 118px!important;transition:none!important}
-.formmain{position:relative;z-index:1;width:88%!important;margin:0 auto!important;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 10px 34px rgba(30,45,90,.20)!important}
-#afterimg{position:absolute!important;left:50%!important;bottom:0!important;transform:translateX(-50%);width:100%!important;height:auto!important;z-index:2!important;pointer-events:none!important}
+#maincontent{width:530px!important;max-width:100%!important;margin:20px auto 0!important}
+#form-wrap{position:relative!important;height:447px!important;top:0!important;overflow:hidden!important;transition:height 1s ease-in-out .3s,top 1s ease-in-out .3s!important;z-index:0}
+#form-wrap:hover{height:1050px!important;top:-200px!important}
+#beforeimg{position:absolute!important;left:50%!important;bottom:126px!important;top:auto!important;transform:translateX(-50%);width:530px!important;height:317px!important;z-index:-1!important;pointer-events:none!important}
+#envelope{position:relative!important;z-index:1;width:500px!important;margin:0 auto!important;padding:200px 0 0!important;transition:none!important}
+.formmain{position:relative;z-index:1;width:95%!important;margin:0 auto!important;background:#fff;border-radius:5px;overflow:hidden;box-shadow:0 0 20px rgba(0,0,0,.35)!important}
+#afterimg{position:absolute!important;left:50%!important;bottom:-2px!important;top:auto!important;transform:translateX(-50%);width:530px!important;height:260px!important;z-index:2!important;pointer-events:none!important}
 }
 @media(max-width:600px){#maincontent{width:100%!important}#envelope{width:100%!important;padding-top:0!important}.formmain{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.12)}}
 
