@@ -26,6 +26,9 @@ nav:
         - name: Su的小站
           link: https://gukeyang.github.io/
           icon: /img/icon/32.png
+        - name: 导航
+          link: /nav/
+          icon: /img/icon/nav.svg
 
 
 # mourn （哀悼日，指定日期网站简单变灰，不包括滚动条）
@@ -1215,7 +1218,7 @@ dynamicEffect:
 inject:
   head:
     # 自定义css
-    - <link rel="stylesheet" href="/css/custom.css?v=20261222a">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261222b">
 
   bottom:
     - <script src="/js/custom.js?v=20261219aa"></script>
