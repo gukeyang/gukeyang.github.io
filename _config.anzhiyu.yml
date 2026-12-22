@@ -13,6 +13,7 @@ menu:
     留言板: /comments/ || anzhiyu-icon-envelope
     朋友圈: /fcircle/ || anzhiyu-icon-circle-dot
   关于: /about/ || anzhiyu-icon-paper-plane
+  导航: /nav/ || anzhiyu-icon-rocket
 
 # nav相关配置
 nav:
