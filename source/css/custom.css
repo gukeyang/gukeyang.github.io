@@ -276,3 +276,10 @@ div#bannerGroup{width:calc(51% - 5px)!important;height:340px!important;margin-ri
 #footer_deal .deal_link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0!important}
 #footer_deal .footer_mini_logo{margin:0!important}
 @media(max-width:768px){#footer_deal{gap:1.1rem}#footer_deal .deal_link{width:40px;height:40px}}
+
+/* 手机版首页卡片：标题两行时与绝对定位的日期重叠，改为流式排布自适应高度 */
+@media(max-width:768px){
+#recent-posts>.recent-post-item>.recent-post-info{height:auto!important;min-height:0!important;overflow:visible;padding-bottom:20px}
+#recent-posts>.recent-post-item .article-title{line-height:1.45!important}
+#recent-posts>.recent-post-item>.recent-post-info>.article-meta-wrap{position:static!important;margin-top:12px}
+}
