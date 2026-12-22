@@ -13,7 +13,7 @@ menu:
     留言板: /comments/ || anzhiyu-icon-envelope
     朋友圈: /fcircle/ || anzhiyu-icon-circle-dot
   关于: /about/ || anzhiyu-icon-paper-plane
-  导航: /nav/ || anzhiyu-icon-rocket
+  个人主页: /nav/ || anzhiyu-icon-rocket
 
 # nav相关配置
 nav:
@@ -26,7 +26,7 @@ nav:
         - name: Su的小站
           link: https://gukeyang.github.io/
           icon: /img/icon/32.png
-        - name: 导航
+        - name: 个人主页
           link: /nav/
           icon: /img/icon/nav.svg
 
@@ -1218,7 +1218,7 @@ dynamicEffect:
 inject:
   head:
     # 自定义css
-    - <link rel="stylesheet" href="/css/custom.css?v=20261222b">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261222c">
 
   bottom:
     - <script src="/js/custom.js?v=20261219aa"></script>
