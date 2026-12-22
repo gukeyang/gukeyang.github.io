@@ -30,14 +30,17 @@ html[data-theme="dark"]{
   --shadow:0 10px 34px rgba(0,0,0,.42);
   --overlay:linear-gradient(180deg,rgba(4,10,24,.42),rgba(6,14,32,.52) 55%,rgba(2,6,16,.72));
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}
+a,button,input,[role="button"]{-webkit-tap-highlight-color:transparent}
+a:focus,button:focus,input:focus,[role="button"]:focus{outline:none}
+a:active,button:active,[role="button"]:active{outline:none}
 ::selection{background:rgba(66,89,239,.85);color:#fff}
 ::-webkit-scrollbar{width:10px}
 ::-webkit-scrollbar-track{background:transparent}
 ::-webkit-scrollbar-thumb{background:rgba(120,145,185,.55);border-radius:99px;border:2px solid transparent;background-clip:padding-box}
 ::-webkit-scrollbar-thumb:hover{background:rgba(90,120,175,.75);background-clip:padding-box}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,[role="button"]:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
 body{
   font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
   color:var(--text);min-height:100vh;-webkit-font-smoothing:antialiased;
