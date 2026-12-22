@@ -29,6 +29,9 @@ nav:
         - name: 个人主页
           link: /nav/
           icon: /img/icon/nav.svg
+        - name: 图床
+          link: https://su-image-host.1656473414.workers.dev
+          icon: /img/icon/image.svg
 
 
 # mourn （哀悼日，指定日期网站简单变灰，不包括滚动条）
@@ -1218,7 +1221,7 @@ dynamicEffect:
 inject:
   head:
     # 自定义css
-    - <link rel="stylesheet" href="/css/custom.css?v=20261222c">
+    - <link rel="stylesheet" href="/css/custom.css?v=20261222d">
 
   bottom:
     - <script src="/js/custom.js?v=20261219aa"></script>
