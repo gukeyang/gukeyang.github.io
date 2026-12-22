@@ -125,17 +125,9 @@ html[data-theme="dark"] .hero h1{color:var(--text)}
   text-shadow:0 1px 10px rgba(20,36,66,.55);margin-bottom:14px;letter-spacing:.04em;
 }
 .group h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.55),transparent)}
-.group h2 .act{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-.mini-btn{
-  padding:5px 13px;border-radius:999px;border:1px solid var(--glass-border);cursor:pointer;font-family:inherit;
-  background:var(--glass);color:var(--text);font-size:13px;backdrop-filter:blur(12px);
-  -webkit-backdrop-filter:blur(12px);transition:all .15s ease;text-shadow:none;
-}
-.mini-btn:hover{background:var(--glass-strong)}
-.mini-btn:active{transform:scale(.96)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:14px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:78px;gap:14px}
 .card{
-  position:relative;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;
+  position:relative;display:flex;align-items:center;gap:14px;height:78px;padding:0 18px;border-radius:18px;overflow:hidden;min-width:0;
   background:var(--glass);border:1px solid var(--glass-border);box-shadow:var(--shadow);
   backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);
   text-decoration:none;color:var(--text);
@@ -154,23 +146,12 @@ html[data-theme="dark"] .hero h1{color:var(--text)}
   position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8px;
   background:rgba(255,255,255,.92);
 }
-.card .meta{min-width:0}
-.card .name{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.card .desc{margin-top:3px;font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .meta{flex:1;min-width:0;overflow:hidden}
+.card .name{display:block;font-size:16px;line-height:1.3;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .desc{display:block;margin-top:3px;font-size:13px;line-height:1.3;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card .cnt{
   position:absolute;top:10px;right:12px;font-size:11px;color:var(--muted);
   font-variant-numeric:tabular-nums;
-}
-.card .del{
-  position:absolute;top:-8px;right:-8px;width:24px;height:24px;border-radius:50%;border:0;cursor:pointer;
-  background:#e5484d;color:#fff;font-size:14px;line-height:1;display:none;align-items:center;justify-content:center;
-  box-shadow:0 4px 12px rgba(0,0,0,.3);z-index:2;
-}
-body.editing .card .del{display:flex}
-.empty{
-  padding:26px;border-radius:18px;text-align:center;color:var(--muted);font-size:14px;
-  background:var(--glass);border:1px dashed var(--glass-border);
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
 }
 .foot{margin-top:48px;text-align:center;font-size:13px;color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(20,36,66,.5)}
 .foot a{color:inherit}
@@ -189,45 +170,21 @@ body.editing .card .del{display:flex}
   box-shadow:0 12px 32px rgba(0,0,0,.3);transition:all .3s ease;max-width:90vw;text-align:center;
 }
 .toast.show{opacity:1;transform:translate(-50%,0)}
-.modal-mask{
-  position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px;
-  background:rgba(10,18,34,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+@media (max-width:900px){
+  .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
-.modal-mask.show{display:flex}
-.modal{
-  width:100%;max-width:400px;border-radius:22px;padding:26px;
-  background:var(--glass-strong);border:1px solid var(--glass-border);box-shadow:var(--shadow);
-  backdrop-filter:blur(24px) saturate(1.6);-webkit-backdrop-filter:blur(24px) saturate(1.6);
-}
-.modal h3{font-size:18px;margin-bottom:18px}
-.modal label{display:block;font-size:13px;color:var(--muted);margin:14px 0 6px}
-.modal input,.modal select{
-  width:100%;height:44px;padding:0 14px;border-radius:12px;font-size:15px;font-family:inherit;
-  border:1px solid var(--glass-border);background:rgba(255,255,255,.55);color:var(--text);outline:none;
-}
-html[data-theme="dark"] .modal input,html[data-theme="dark"] .modal select{background:rgba(255,255,255,.08)}
-.modal input:focus,.modal select:focus{border-color:var(--accent)}
-.modal .row{display:flex;gap:10px;margin-top:22px}
-.modal .row button{
-  flex:1;height:44px;border-radius:12px;border:0;cursor:pointer;font-size:15px;font-family:inherit;
-  transition:transform .15s ease;
-}
-.modal .row button:active{transform:scale(.97)}
-.btn-primary{background:var(--accent);color:#fff;font-weight:700}
-.btn-ghost{background:transparent;border:1px solid var(--glass-border)!important;color:var(--text)}
 @media (max-width:640px){
   .wrap{padding:18px 14px 44px}
   .hero{padding-top:26px}
   .avatar{width:78px;height:78px}
-  .cards{grid-template-columns:repeat(2,1fr);gap:10px}
-  .card{padding:13px 12px;gap:10px;border-radius:15px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:76px;gap:10px}
+  .card{height:76px;padding:0 12px;gap:10px;border-radius:15px}
   .card .ico{width:38px;height:38px;border-radius:11px;font-size:16px}
   .card .name{font-size:14px}
   .card .desc{font-size:11px}
   .searchbar button{padding:0 18px}
   .to-top{right:14px;bottom:18px}
 }
-@media (max-width:360px){.cards{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){
   body,.card,.weather,.suggest{animation:none}
   html{scroll-behavior:auto}
@@ -271,24 +228,6 @@ html[data-theme="dark"] .modal input,html[data-theme="dark"] .modal select{backg
 
 <button class="to-top" id="toTop" type="button" title="回到顶部">↑</button>
 <div class="toast" id="toast"></div>
-<input type="file" id="importFile" accept=".json,application/json" style="display:none">
-
-<div class="modal-mask" id="modalMask">
-  <div class="modal">
-    <h3>添加链接</h3>
-    <label for="fName">名称</label>
-    <input id="fName" type="text" placeholder="比如：知乎">
-    <label for="fUrl">网址</label>
-    <input id="fUrl" type="text" placeholder="比如：zhihu.com">
-    <label for="fGroup">分类</label>
-    <select id="fGroup"></select>
-    <div class="row">
-      <button class="btn-ghost" id="cancelAdd" type="button">取消</button>
-      <button class="btn-primary" id="confirmAdd" type="button">添加</button>
-    </div>
-  </div>
-</div>
-
 <script>
 var GROUPS = [
   { id:"mine", title:"我的", links:[
@@ -319,8 +258,7 @@ var GROUPS = [
     { name:"JSON 格式化", desc:"bejson.com", url:"https://www.bejson.com", color:"#0e7c86", ch:"J" },
     { name:"正则测试", desc:"regex101.com", url:"https://regex101.com", color:"#2b3a55", ch:".*" },
     { name:"图片压缩", desc:"tinypng.com", url:"https://tinypng.com", color:"#3aa655", ch:"图" }
-  ]},
-  { id:"fav", title:"我的收藏", links:[] }
+  ]}
 ];
 
 var ENGINES = [
@@ -359,19 +297,15 @@ var QUOTES = [
   "日拱一卒，功不唐捐。"
 ];
 
-var LS_LINKS = "su-nav-custom-links";
 var LS_THEME = "su-nav-theme";
 var LS_ENGINE = "su-nav-engine";
 var LS_CLICKS = "su-nav-clicks";
 var LS_WALL = "su-nav-wallpaper";
-var COLORS = ["#4259ef","#fb7299","#0e7c86","#f48024","#6db33f","#5b5bd6","#c20c0c","#2b3a55"];
 
 function loadJSON(key, fallback){
   try { var v = JSON.parse(localStorage.getItem(key) || "null"); return v == null ? fallback : v; }
   catch(e){ return fallback; }
 }
-function loadCustom(){ return loadJSON(LS_LINKS, []); }
-function saveCustom(list){ localStorage.setItem(LS_LINKS, JSON.stringify(list)); }
 function loadClicks(){ return loadJSON(LS_CLICKS, {}); }
 function esc(s){
   return String(s).replace(/[&<>"']/g, function(c){
@@ -396,11 +330,10 @@ function allLinks(){
   GROUPS.forEach(function(g){
     g.links.forEach(function(l){ if (!seen[l.url]) { seen[l.url] = 1; out.push(l); } });
   });
-  loadCustom().forEach(function(l){ if (!seen[l.url]) { seen[l.url] = 1; out.push(l); } });
   return out;
 }
 
-function cardHTML(l, custom, delay, count){
+function cardHTML(l, delay, count){
   var host = hostOf(l.url);
   var html = '<a class="card" href="' + esc(l.url) + '" target="_blank" rel="noopener"'
     + ' data-url="' + esc(l.url) + '" style="animation-delay:' + delay + 'ms">'
@@ -410,11 +343,8 @@ function cardHTML(l, custom, delay, count){
     + ' onerror="this.remove()">'
     + "</span>"
     + '<span class="meta"><span class="name">' + esc(l.name) + '</span>'
-    + '<span class="desc" style="display:block">' + esc(l.desc || host) + "</span></span>";
+    + '<span class="desc">' + esc(l.desc || host) + "</span></span>";
   if (count) html += '<span class="cnt">' + count + " 次</span>";
-  if (custom) {
-    html += '<button class="del" type="button" data-del="' + esc(l.id) + '" title="删除">×</button>';
-  }
   return html + "</a>";
 }
 
@@ -428,67 +358,23 @@ function frequentHTML(){
     .slice(0, 6);
   if (!top.length) return "";
   var html = '<section class="group"><h2>⭐ 常用</h2><div class="cards">';
-  top.forEach(function(u, i){ html += cardHTML(byUrl[u], false, i * 50, clicks[u]); });
+  top.forEach(function(u, i){ html += cardHTML(byUrl[u], i * 50, clicks[u]); });
   return html + "</div></section>";
 }
 
 function render(){
-  var custom = loadCustom();
   var html = frequentHTML();
   var idx = 0;
   GROUPS.forEach(function(g){
-    var mine = custom.filter(function(c){ return c.group === g.id; });
-    var all = g.links.map(function(l){ return { link:l, custom:false }; })
-      .concat(mine.map(function(l){ return { link:l, custom:true }; }));
-    html += '<section class="group"><h2>' + esc(g.title);
-    if (g.id === "fav") {
-      html += '<span class="act">'
-           +  '<button class="mini-btn" id="addBtn" type="button">+ 添加</button>'
-           +  '<button class="mini-btn" id="exportBtn" type="button">导出</button>'
-           +  '<button class="mini-btn" id="importBtn" type="button">导入</button>'
-           +  '<button class="mini-btn" id="editBtn" type="button">编辑</button></span>';
-    }
-    html += "</h2>";
-    if (!all.length) {
-      html += '<div class="empty">还没有收藏，点右上角「+ 添加」把常用站点放进来</div>';
-    } else {
-      html += '<div class="cards">';
-      all.forEach(function(item){
-        html += cardHTML(item.link, item.custom, Math.min(idx++, 12) * 45, 0);
-      });
-      html += "</div>";
-    }
-    html += "</section>";
+    html += '<section class="group"><h2>' + esc(g.title) + '</h2><div class="cards">';
+    g.links.forEach(function(l){
+      html += cardHTML(l, Math.min(idx++, 12) * 45, 0);
+    });
+    html += "</div></section>";
   });
   document.getElementById("groups").innerHTML = html;
-
-  var addBtn = document.getElementById("addBtn");
-  var editBtn = document.getElementById("editBtn");
-  var exportBtn = document.getElementById("exportBtn");
-  var importBtn = document.getElementById("importBtn");
-  if (addBtn) addBtn.onclick = openModal;
-  if (exportBtn) exportBtn.onclick = exportBookmarks;
-  if (importBtn) importBtn.onclick = function(){ document.getElementById("importFile").click(); };
-  if (editBtn) editBtn.onclick = function(){
-    document.body.classList.toggle("editing");
-    editBtn.textContent = document.body.classList.contains("editing") ? "完成" : "编辑";
-  };
-  Array.prototype.forEach.call(document.querySelectorAll("[data-del]"), function(btn){
-    btn.onclick = function(ev){
-      ev.preventDefault(); ev.stopPropagation();
-      saveCustom(loadCustom().filter(function(c){ return c.id !== btn.getAttribute("data-del"); }));
-      var editing = document.body.classList.contains("editing");
-      render();
-      if (editing) {
-        document.body.classList.add("editing");
-        var eb = document.getElementById("editBtn");
-        if (eb) eb.textContent = "完成";
-      }
-    };
-  });
   Array.prototype.forEach.call(document.querySelectorAll(".card[data-url]"), function(card){
     card.addEventListener("click", function(){
-      if (document.body.classList.contains("editing")) return;
       var clicks = loadClicks();
       var u = card.getAttribute("data-url");
       clicks[u] = (clicks[u] || 0) + 1;
@@ -497,62 +383,6 @@ function render(){
     });
   });
 }
-
-/* 书签导入导出 */
-function exportBookmarks(){
-  var data = {
-    app: "su-nav", version: 1,
-    exportedAt: new Date().toISOString(),
-    links: loadCustom()
-  };
-  var blob = new Blob([JSON.stringify(data, null, 2)], { type:"application/json" });
-  var a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = "su-nav-bookmarks.json";
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
-  toast("已导出 " + data.links.length + " 个收藏，换设备导入即可");
-}
-document.getElementById("importFile").addEventListener("change", function(ev){
-  var file = ev.target.files && ev.target.files[0];
-  ev.target.value = "";
-  if (!file) return;
-  var reader = new FileReader();
-  reader.onload = function(){
-    try {
-      var parsed = JSON.parse(String(reader.result));
-      var incoming = Array.isArray(parsed) ? parsed : parsed.links;
-      if (!Array.isArray(incoming)) throw new Error("格式不对");
-      var list = loadCustom();
-      var seen = {};
-      list.forEach(function(c){ seen[c.url + "|" + c.group] = 1; });
-      var added = 0;
-      incoming.forEach(function(item){
-        if (!item || !item.name || !item.url) return;
-        var url = /^https?:\/\//i.test(item.url) ? item.url : "https://" + item.url;
-        var group = GROUPS.some(function(g){ return g.id === item.group; }) ? item.group : "fav";
-        if (seen[url + "|" + group]) return;
-        seen[url + "|" + group] = 1;
-        list.push({
-          id: item.id || ("c" + Date.now() + Math.floor(Math.random() * 100000)),
-          name: String(item.name), url: url, group: group,
-          desc: item.desc || hostOf(url),
-          ch: item.ch || String(item.name).slice(0,1),
-          color: item.color || COLORS[list.length % COLORS.length]
-        });
-        added++;
-      });
-      saveCustom(list);
-      render();
-      toast(added ? "导入成功，新增 " + added + " 个收藏" : "没有新收藏可导入（可能已存在）");
-    } catch(e) {
-      toast("导入失败：文件不是有效的导航书签 JSON");
-    }
-  };
-  reader.readAsText(file);
-});
 
 /* 时钟 + 问候 */
 function pad(n){ return (n < 10 ? "0" : "") + n; }
@@ -739,39 +569,6 @@ window.addEventListener("scroll", function(){
   toTop.classList.toggle("show", window.scrollY > 400);
 }, { passive:true });
 toTop.onclick = function(){ window.scrollTo({ top:0, behavior:"smooth" }); };
-
-/* 添加链接 */
-var modalMask = document.getElementById("modalMask");
-function openModal(){
-  document.getElementById("fGroup").innerHTML = GROUPS.map(function(g){
-    return '<option value="' + g.id + '"' + (g.id === "fav" ? " selected" : "") + ">" + esc(g.title) + "</option>";
-  }).join("");
-  document.getElementById("fName").value = "";
-  document.getElementById("fUrl").value = "";
-  modalMask.classList.add("show");
-  document.getElementById("fName").focus();
-}
-function closeModal(){ modalMask.classList.remove("show"); }
-document.getElementById("cancelAdd").onclick = closeModal;
-modalMask.onclick = function(ev){ if (ev.target === modalMask) closeModal(); };
-document.getElementById("confirmAdd").onclick = function(){
-  var name = document.getElementById("fName").value.trim();
-  var url = document.getElementById("fUrl").value.trim();
-  var group = document.getElementById("fGroup").value;
-  if (!name || !url) { alert("名称和网址都要填哦"); return; }
-  if (!/^https?:\/\//i.test(url)) url = "https://" + url;
-  var list = loadCustom();
-  list.push({
-    id: "c" + Date.now(),
-    name: name, url: url, group: group,
-    desc: hostOf(url), ch: name.slice(0,1),
-    color: COLORS[list.length % COLORS.length]
-  });
-  saveCustom(list);
-  closeModal();
-  render();
-  toast("已添加「" + name + "」");
-};
 
 render();
 </script>
